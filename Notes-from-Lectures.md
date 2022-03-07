@@ -29,3 +29,19 @@ PLATFORM:
 
 
 Queue for features 
+
+
+-----------------------------------------------------
+
+Gokhan's notes
+
+- Notifications have to work, location and time has to work, search has to work 
+- History of services. I must be able to see what I offered and What services I received. I must be able to see the number of things.
+- I will be able to see follow activities.
+- We must use W3C Activity streams standards to represent events such as when somebody has done something.
+- There must be a user type admin. This user must see how many services have been created, who logged in, etc.
+- Admin can see a service which is very well but anybody did not apply. It may set a featured service. There may be a featured services queue.
+- If there is inappropriate things in services, users can report and admins can set it as invisible.
+- There should be a recommendation engine. We must have a recommendations page. We should show the services in which the user probably will like to the user.
+- Admin must be able to see activities by date.
+- There must be an application deadline to services.
