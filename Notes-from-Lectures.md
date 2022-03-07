@@ -68,7 +68,9 @@ PLATFORM:
 * How many events to notify the user? Any limitation such as Duration limit (past 7 days)? (or all)
 * Should we see the activity details of any user profile visited?
 * Will we create a web page from scratch or build one of ourselves webpage?
-*
+
+
+
 
 
 
