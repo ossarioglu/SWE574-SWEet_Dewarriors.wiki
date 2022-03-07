@@ -11,7 +11,7 @@ REQUIREMENTS
 	* Editing DL - notification for editing (last 24 hours no edit)
 * Notification have to work for entire system
 * Time and location have to work (given distance to given location) OSLO example
-* History of services - what services are offered. My own activities
+* History of services - what services are offered. My own activities (Activity Log)
 * Follow users works
 	* Recent activities of following users: who’s editing, who is active W3C standard activity (When somebody is doing something)
 * Admin user type: Gives you  ability to see entire system. 
@@ -64,6 +64,11 @@ PLATFORM:
 * What's the expectation from "detailed search feature"? (keywords in all areas, date interval, location, service type (online/offline)
 * Do we need sorting?
 * What's Milestones and Deadline for Demo?
+* Is there any different specification for "Handshaking Feature" from last semester?
+* How many events to notify the user? Any limitation such as Duration limit (past 7 days)? (or all)
+* Should we see the activity details of any user profile visited?
+* Will we create a web page from scratch or build one of ourselves webpage?
+*
 
 
 
