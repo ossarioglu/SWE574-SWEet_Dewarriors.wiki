@@ -75,14 +75,17 @@ PLATFORM:
     * ** Ability to show more in case asked ** 
 * Should we see the activity details of any user profile visited?
     * ** This may give information about users that we don't know. We can see at profile page **
-    * ** Summary data for history 
+    * ** Summary data for history **
+    
 * Will we create a web page from scratch or build one of ourselves webpage?
     * ** We will decide on this **
     * ** Better to assess the situation to use one's code as basis and add features on it **
 
 * Backend should be API
 * User interface design: Titles, Names, Summary - Visit Pinterest, etc to have a view
-
+* Notifications: applied for your service, system waiting for handshaking (rating)
+* Timeline: Example: "Sabri created a service in Istanbul 3 mins ago / yesterday"
+* 
 
 
 
