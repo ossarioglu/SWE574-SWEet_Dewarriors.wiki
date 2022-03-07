@@ -62,13 +62,26 @@ PLATFORM:
 
 # Elicitation Questions:
 * What's the expectation from "detailed search feature"? (keywords in all areas, date interval, location, service type (online/offline)
+    * ** Tags, hiyerarşik tag, wikidata for tagging **
 * Do we need sorting?
+    * ** Rank the results: sooner/closer is more important, sort in different criteria **
 * What's Milestones and Deadline for Demo?
+    * ** We will have our own plans, there may be some imposed milestones from customers **
+    * ** 1st Milestone: Minimum Requirements, Design Finished, Team Project Merged, Prototyping finished : 4weeks later **
 * Is there any different specification for "Handshaking Feature" from last semester?
-* How many events to notify the user? Any limitation such as Duration limit (past 7 days)? (or all)
+    * ** All remained from previous semester ** 
+* How many events to activity notification the user? Any limitation such as Duration limit (past 7 days)? (or all)
+    * ** 2 weeks **  
+    * ** Ability to show more in case asked ** 
 * Should we see the activity details of any user profile visited?
+    * ** This may give information about users that we don't know. We can see at profile page **
+    * ** Summary data for history 
 * Will we create a web page from scratch or build one of ourselves webpage?
+    * ** We will decide on this **
+    * ** Better to assess the situation to use one's code as basis and add features on it **
 
+* Backend should be API
+* User interface design: Titles, Names, Summary - Visit Pinterest, etc to have a view
 
 
 
