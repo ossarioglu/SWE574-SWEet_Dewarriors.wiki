@@ -18,7 +18,7 @@ REQUIREMENTS
 	* How may users, logins, activity in system (DASHBOARD) 
 		* Compare situations in interval of times (Graphs - fancy looking)
 		* Customizable time (interval selection) Default week could be used
-	* Admin - Showcase (feature) services that they don’t have attention, but nobody noticed
+	* Admin - Showcase (featured) services that they don’t have attention, but nobody noticed
 	* Inappropriate service flag (inactive - in visible)
 * Search active
 * Recommendation Feature:
@@ -44,3 +44,26 @@ PLATFORM:
 - There should be a recommendation engine. We must have a recommendations page. We should show the services in which the user probably will like to the user.
 - Admin must be able to see activities by date.
 - There must be an application deadline to services.
+
+# Betul's notes
+
+* Recommendation success algorithm (Like and take the service)
+    * System asks you whether you like the recommendation
+
+# Discussions:
+* Keywords: Edit, Follow, Recommendation, Browse, Search, History, Featured Service, Main Page (having these featured services), Notifications
+   * List Featured Services for admin
+* Admin:
+   * New users 
+* Search:
+   * Search containing search parameter by topic, tags, profile, etc.
+   * Offline / Online
+   * Start date
+
+# Elicitation Questions:
+* What's the expectation from "detailed search feature"? (keywords in all areas, date interval, location, service type (online/offline)
+* Do we need sorting?
+* What's Milestones and Deadline for Demo?
+
+
+
