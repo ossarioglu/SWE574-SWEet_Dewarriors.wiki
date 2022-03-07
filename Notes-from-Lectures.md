@@ -1,5 +1,7 @@
 7th March 2022
 
+# Osman's Notes
+
 We will make all non-working services working
 Application process flow
 
@@ -30,7 +32,7 @@ PLATFORM:
 
 -----------------------------------------------------
 
-Gokhan's notes
+# Gokhan's notes
 
 - Notifications have to work, location and time has to work, search has to work 
 - History of services. I must be able to see what I offered and What services I received. I must be able to see the number of things.
