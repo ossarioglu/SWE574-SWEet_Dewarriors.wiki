@@ -27,6 +27,8 @@
 
 **Requirements**
 
+* [Preliminary requirements](https://github.com/ossarioglu/SWE574-Group2/wiki/Preliminary-requirements)
+
 ***
 
 
