@@ -16,7 +16,7 @@
 ***
 
 * We assigned [tasks](https://github.com/ossarioglu/SWE574-Group2/projects/2) to each other.(Tasks of researching, organizing repo and working on requirements)
-* We created new necessary [labels](https://github.com/ossarioglu/SWE574-Group2/labels)together.
+* We created new necessary [labels](https://github.com/ossarioglu/SWE574-Group2/labels) together.
 * We discussed the potential basic codes, to use.
 
 
