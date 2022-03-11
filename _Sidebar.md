@@ -1,1 +1,1 @@
- ![home](https://www.iconfinder.com/icons/3200459/download/svg/4096 width=5;) Wiki Home
+ ![home](https://www.iconfinder.com/icons/3200459/download/svg/4096 width=5) Wiki Home
