@@ -23,7 +23,7 @@ Our project is about developing a **platform** where people can _learn_, _teach_
 
  <img src="https://thumbs.dreamstime.com/b/wooden-ladder-sketch-doodle-hand-drawn-illustration-43214784.jpg" width="80" height="60"> 
 
-1. Firstly we work on **requirements elicitation** which can be regarded as the most essential part of our project.
+1. Firstly we work on [**requirements elicitation**](https://github.com/ossarioglu/SWE574-Group2/wiki/Preliminary-requirements) which can be regarded as the most essential part of our project.
 
 2. After gathering the **final requirements**, the next step will be to draw the [**diagrams**](https://github.com/ossarioglu/SWE574-Group2/wiki/Diagrams)(use-case diagram, class diagram and sequence diagrams)
 
