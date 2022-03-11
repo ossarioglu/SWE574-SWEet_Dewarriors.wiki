@@ -6,6 +6,11 @@ This wiki is made for SWE 574 group project. Here, we document the **important n
 
 ***
 
+
+
+
 ### Project description
+
+ <img src="https://www.clipartkey.com/mpngs/m/17-177764_teamwork.png" width="80" height="60"> 
 
 Our project is about developing a **platform** where people can _learn_, _teach_ and _socialize_, completely for **free**. On this platform, members can offer to provide a service such as teaching how to cook, code or even fixing a door, and other members can join these events or services to learn new things.
