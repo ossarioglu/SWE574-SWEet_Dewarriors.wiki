@@ -22,9 +22,14 @@ Our project is about developing a **platform** where people can _learn_, _teach_
 ### Development Phase
 
 
-1.Firstly we work on **requirements elicitation** which can be regarded as the most essential part of our project
-2.After gathering the **final requirements**, the next step will be to draw the **diagrams**(use-case diagram, class diagram and sequence diagrams)
-3.The third step is to create **mockups** and **scenarios**, in order to have a vivid vision of the future product.
-4.On the forth phase we **pick a base platform** that satisfies all the SWE 573 requirements to work on.
-5.Fifth step is the **implementation** phase
+1. Firstly we work on **requirements elicitation** which can be regarded as the most essential part of our project.
+
+2. After gathering the **final requirements**, the next step will be to draw the **diagrams**(use-case diagram, class diagram and sequence diagrams)
+
+3. The third step is to create **mockups** and **scenarios**, in order to have a vivid vision of the future product.
+
+4. On the forth phase we **pick a base platform** that satisfies all the SWE 573 requirements to work on.
+
+5. Fifth step is the **implementation** phase.
+
 6.And the last step is to **dockerize** the final project.
