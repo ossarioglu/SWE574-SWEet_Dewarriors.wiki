@@ -32,4 +32,4 @@ Our project is about developing a **platform** where people can _learn_, _teach_
 
 5. Fifth step is the **implementation** phase.
 
-6.And the last step is to **dockerize** the final project.
+6. And the last step is to **dockerize** the final project.
