@@ -47,7 +47,7 @@
 
 **Mockups**
 
-* [Mockups]()
+* [Mockups](https://github.com/ossarioglu/SWE574-Group2/wiki/Mockups)
 ***
 
 
