@@ -4,6 +4,7 @@
 
 
 ***
+
  <img srchttps://cdn5.vectorstock.com/i/1000x1000/03/44/newspaper-hand-drawn-icon-vector-12660344.jpg" width="50" height="50"> 
 
 **Meetings' highlights**
