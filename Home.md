@@ -19,7 +19,7 @@ Our project is about developing a **platform** where people can _learn_, _teach_
 
 
 
-### Development Phase
+### Development Phases
 
  <img src="https://thumbs.dreamstime.com/b/wooden-ladder-sketch-doodle-hand-drawn-illustration-43214784.jpg" width="80" height="70"> 
 
