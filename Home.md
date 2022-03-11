@@ -8,4 +8,4 @@ This wiki is made for SWE 574 group project. Here, we document the **important n
 
 Project description
 
-Our project is about developing a **platform** where people can _learn_, _teach_ and _socialize_, completely for **free**. On this platform members can offer to provide a service such as teaching how to cook, code or even fixing a door, and other members can join these events or services to learn new things.
+Our project is about developing a **platform** where people can _learn_, _teach_ and _socialize_, completely for **free**. On this platform, members can offer to provide a service such as teaching how to cook, code or even fixing a door, and other members can join these events or services to learn new things.
