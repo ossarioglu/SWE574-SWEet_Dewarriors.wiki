@@ -21,7 +21,7 @@ Our project is about developing a **platform** where people can _learn_, _teach_
 
 ### Development Phase
 
- <img src="https://thumbs.dreamstime.com/b/wooden-ladder-sketch-doodle-hand-drawn-illustration-43214784.jpg" width="80" height="60"> 
+ <img src="https://thumbs.dreamstime.com/b/wooden-ladder-sketch-doodle-hand-drawn-illustration-43214784.jpg" width="80" height="70"> 
 
 1. Firstly we work on [**requirements elicitation**](https://github.com/ossarioglu/SWE574-Group2/wiki/Preliminary-requirements) which can be regarded as the most essential part of our project.
 
