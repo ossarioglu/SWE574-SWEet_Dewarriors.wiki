@@ -2,6 +2,6 @@
 
 
 
-### This wiki is made for SWE 574 group project. Here, our team documents the important notes, and project essentials.
+This wiki is made for SWE 574 group project. Here, our team documents the important notes, and project essentials.
 
 ***
