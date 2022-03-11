@@ -1,1 +1,1 @@
-{% include icon name='info' %} Wiki Home
+ Wiki Home
