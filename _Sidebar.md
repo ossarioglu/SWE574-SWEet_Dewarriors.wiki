@@ -1,1 +1,1 @@
- ![home](https://www.iconfinder.com/icons/3200459/download/svg/4096) Wiki Home
+ ![home](https://icon2.cleanpng.com/20191115/wpy/transparent-social-media-hand-drawn-icon-home-sketch-icon-sket-5dcef4369fa7a6.513519281573844022654.jpg) Wiki Home
