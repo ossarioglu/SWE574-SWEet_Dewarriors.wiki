@@ -1,4 +1,4 @@
- <img src="https://thumbs.dreamstime.com/b/hand-drawn-home-icon-doodle-sketch-style-decoration-element-isolated-white-background-flat-design-vector-illustration-eleme-128766273.jpg" width="50" height="50"> 
+ <img src="https://thumbs.dreamstime.com/b/hand-drawn-home-icon-doodle-sketch-style-decoration-element-isolated-white-background-flat-design-vector-illustration-eleme-128766273.jpg" width="60" height="60"> 
 
 
 
@@ -34,4 +34,13 @@
 
 
 **Diagrams**
+
+***
+
+
+ <img src="https://media.istockphoto.com/vectors/hand-drawn-icon-of-difference-brushes-palette-tube-of-paint-isolated-vector-id1265222940?k=20&m=1265222940&s=170667a&w=0&h=GaZ37IK78E89W2JVifGq2J-Bj_OrlfBJls8-pMPo00I=" width="70" height="70"> 
+
+
+**Mockups**
+
 
