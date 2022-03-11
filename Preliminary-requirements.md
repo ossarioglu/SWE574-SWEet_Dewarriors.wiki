@@ -40,7 +40,6 @@ PLATFORM:
 * Recommendation success algorithm (Like and take the service)
     * System asks you whether you like the recommendation
 
-# Discussions:
 * Keywords: Edit, Follow, Recommendation, Browse, Search, History, Featured Service, Main Page (having these featured services), Notifications
    * List Featured Services for admin
 * Admin:
