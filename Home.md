@@ -25,7 +25,7 @@ Our project is about developing a **platform** where people can _learn_, _teach_
 
 1. Firstly we work on **requirements elicitation** which can be regarded as the most essential part of our project.
 
-2. After gathering the **final requirements**, the next step will be to draw the **diagrams**(use-case diagram, class diagram and sequence diagrams)
+2. After gathering the **final requirements**, the next step will be to draw the [**diagrams**](https://github.com/ossarioglu/SWE574-Group2/wiki/Diagrams)(use-case diagram, class diagram and sequence diagrams)
 
 3. The third step is to create **mockups** and **scenarios**, in order to have a vivid vision of the future product.
 
