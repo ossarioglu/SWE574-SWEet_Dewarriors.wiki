@@ -18,3 +18,20 @@
 * [7/03/22](https://github.com/ossarioglu/SWE574-Group2/wiki/Meetings%27-highlights/_edit)
 
 * [8/03/22](https://github.com/ossarioglu/SWE574-Group2/wiki/Meetings'-highlights#80322)
+
+***
+
+
+ <img src="https://media.istockphoto.com/vectors/doodlestyle-todo-list-a-checklist-to-mark-a-task-as-completed-the-is-vector-id1249999453?k=20&m=1249999453&s=170667a&w=0&h=JOWPkr_8e5rpDu_z3qvl9UCr4A9jLW8PvSLI8ERWMGs=" width="60" height="60"> 
+
+
+**Requirements**
+
+***
+
+
+ <img src="https://media.istockphoto.com/vectors/bar-chart-3d-effect-drawing-vector-id1153640369?k=20&m=1153640369&s=612x612&w=0&h=1ptmIU-t8ma0YmlobZbLGgEVX4vL_hitaebYZIgGQ4o=" width="60" height="60"> 
+
+
+**Diagrams**
+
