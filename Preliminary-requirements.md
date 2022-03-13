@@ -1,3 +1,58 @@
+## Membership and Registration:
+|**Requirements** | **Osman** | **Gökhan** | **Zahra** | **Sabri** |
+|:------------------|:-----|:-------|:-----|:-----|
+|Authenticated users can use the platform. Members, who are real people, form the community.|x|x|||
+|Guests users can monitor the most popular upcoming public events,  recent events, what kind of services provided, basic offerings and what's going on at society.|x|x|x||
+|Guests shall be able to search for services, events, members, locations.|x|x|x||
+|In order to be authenticated, users should follow a sign-up process.|x|||x|
+|Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.|x|x|x||
+|     * Valid email address and password|x|x|x||
+|     * Username|x||x||
+|     * First name|x|x|x||
+|     * Last name|x|x|x||
+|     * Mobile phone number.||x|||
+|     * Personal interests and skills with information on "What do you know or good at?", "What would you like to learn or interested in?" |x|x|x||
+|     * A short bio|x|x|||
+|     * Location|x|x|x||
+|Picture is an optional field, maybe beneficial for attacking users for your services, or getting service.|x||x||
+|Members shall receive a verification email after registration.||x|||
+|System shall not have any approval pending process which means everyone can join the community.|||x||
+|Members will have 5 gift credits for the signup|x|||x|
+|Members shall be able to log in by email and password.||x||x|
+|Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.|x||x||
+|General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior|x||x||
+|Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.|x||x||
+||||||
+|"New Comers" to systems are promoted by reminders.|x|x|x||
+|There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.|x|x|x||
+| **Below Requires Team Discussion** |||||
+|Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.||x|||
+|Master Event Organizer badge shall be deserved after organizing 30+ events.||x|||
+|Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.||x|||
+|Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.||x|||
+||||||
+|Users will be able to recover their password||||x|
+|Users can edit their profile information||||x|
+|Users will be able to logout||||x|
+|User shall be blocked after 10 invalid password attempt.||||x|
+|Users' password shall be stored in database with MD5 hash.||||x|
+|Users shall not be able to set a password less than 8 character.||||x|
+|Application shall keep personal data properly in accordance with KVKK||||x|
+||||||
+|Guests shall not be able to see members participating in the events.||x|||
+|Guests shall not be able to attend public events accepting limited members.||x|||
+|Guests shall not be able to officially attend public events accepting unlimited people.||x|||
+|Guests shall see registration advice to the application.||x|||
+
+
+
+
+
+
+
+
+
+
 # Preliminary requirements
 
 We will make all non-working services working
