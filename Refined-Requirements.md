@@ -44,7 +44,21 @@
 |Guests shall not be able to officially attend public events accepting unlimited people.||x|||
 |Guests shall see registration advice to the application.||x|||
 
-
+## Administration of Platform:
+|**Requirements** | **Osman** | **Gökhan** | **Zahra** | **Sabri** |
+|:------------------|:-----|:-------|:-----|:-----|
+|A group of moderators will be assigned as admin at first.|x||||
+|Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.|||x|x|
+|Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.|x||x||
+|Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.|||x|x|
+|Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.|||x||
+|Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.|||x||
+|Admins shall be able to manually add a user in case there is a problem with her/his account.|||x||
+|Admins shall be able to manually remove a user.|||x|x|
+|Admins shall be able to solve the software related problems.|||x||
+|Admins shall be able to see all the conflicts as well as private details of each user.|x||x||
+|According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.|x||||
+|As 2nd version, delegation to some users is possible according to good-will.|x||||
 
 
 
