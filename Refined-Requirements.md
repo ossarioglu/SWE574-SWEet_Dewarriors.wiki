@@ -60,14 +60,16 @@
 |According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.|x||||
 |As 2nd version, delegation to some users is possible according to good-will.|x||||
 
+## Features of System:
+|**Requirements** | **Osman** | **Gökhan** | **Zahra** | **Sabri** |
+|:------------------|:-----|:-------|:-----|:-----|
+|**To be updated**|||||
 
 
 
 
 
-
-
-# Preliminary requirements
+# NEW SEMESTER Requirements
 
 We will make all non-working services working
 Application process flow
