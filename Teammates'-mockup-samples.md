@@ -13,5 +13,5 @@
 ***
 
 # Zahra
-### Applied tool: Adobe illustrator
+### Applied tool: Adobe XD
 <img width="892" alt="Screen Shot 2022-03-15 at 15 09 38" src="https://user-images.githubusercontent.com/68889066/158375487-898fee04-fb0e-46b9-a212-d0b2f43f04e6.png">
