@@ -270,12 +270,16 @@ PLATFORM:
    * Offline / Online
    * Start date
 
-# New requirements
+## New requirements
 
-###Zahra
 
-Search feature:
+***
 
-. Search results, shall be a mixture of new comers offer and others.
-. There needs to be a small bonus for people who takes offers from new comers
+
+### Zahra
+
+**Search feature:**
+
+* Search results, shall be a mixture of new comers offer and others.
+* There needs to be a small bonus for people who takes offers from new comers
 
