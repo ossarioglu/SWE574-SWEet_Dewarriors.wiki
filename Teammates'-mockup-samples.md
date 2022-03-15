@@ -1,4 +1,4 @@
-### Mockup jobs from SWE 573
+### Mockup designs from SWE 573
 
 ***
 
