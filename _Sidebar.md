@@ -27,7 +27,8 @@
 
 **Requirements**
 
-* [Refined requirements](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Refined-Requirements)
+* [Refined requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Refined-Requirements)
+* [New Semester requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/New-Semester-Requirements-v1)
 
 ***
 
