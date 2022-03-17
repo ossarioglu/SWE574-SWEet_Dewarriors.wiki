@@ -56,7 +56,7 @@
  <img src="https://thumbs.dreamstime.com/b/film-doodle-icon-vector-illustration-color-164465324.jpg" width="70" height="70"> 
 
 
-**Scenarios**
+**Use-Case Model**
 
-* [Scenarios](https://github.com/ossarioglu/SWE574-Group2/wiki/Scenarios)
+* [Use-Case Model](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-Case-Model)
 
