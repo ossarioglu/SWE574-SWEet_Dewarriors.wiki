@@ -65,6 +65,8 @@ A User views events that are relevant to her/his profile. User requests for atte
 A User requests for the cancellation of her/his attendance at the service. The system deletes the User's service attendance and updates the participant count of the service. Activity Stream Service logs User's service attendance cancellation. Notification Service notifies the service owner regarding the User's service attendance cancellation. Credit Service refunds the User's credits that were collected for the service attendance.
 
 **Q:** What about the cancellation deadline? Is it for Users or Owners?
+**COMMENT:** Consider "NO-SHOW", "FORCE MAJEUR CANCELATION", "AGREED CANCELLATION?"
+
 
 ## Cancel Event Attendance
 A User requests for the cancellation of her/his attendance at the event. The system deletes the User's event attendance and updates the participant count of the event. Activity Stream Service logs User's event attendance cancellation. Notification Service notifies the event owner regarding the User's event attendance cancellation.
