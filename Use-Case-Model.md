@@ -34,7 +34,7 @@ User submits the Service and the system records it. Activity Stream Service logs
 
 **Q:** Who are the users that probably want to know about a created service? 
 
-**Q:** What about max service ownership validations? 
+**ASK TO SUZAN HOCA:** What about max service ownership validations? (Instead can we have a credit limit?)
 
 ## Create Event
 A User goes to the "Create Event" page, enters the title, location, time, participant limit. User also tags her/his Event, using tags from Wikidata / Tag Service (What happens if problems occur with Wikidata?).
