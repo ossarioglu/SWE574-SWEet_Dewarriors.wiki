@@ -27,7 +27,7 @@ A User visits the system and enters her/his credentials, which are email and pas
 A User clicks the logout. Then the system clears her/his session data stored in the system. Activity Stream Service logs the "User's logout".
 
 ## Create Service
-A User goes to the "Create Service" page, enters the title, location, time, participant limit, credits, requires approval values. User also tags her/his Service, using tags from Wikidata / Tag Service.
+A User goes to the "Create Service" page, enters the title, location, time, participant limit, credits. User also tags her/his Service, using tags from Wikidata / Tag Service.
 User submits the Service and the system records it. Activity Stream Service logs the "Service Creation". Notification Service notifies Users, who probably want to know about the created service.
 
 **Q:** What happens if problems occur with Wikidata when the Tag Service requests?
@@ -37,7 +37,7 @@ User submits the Service and the system records it. Activity Stream Service logs
 **ASK TO SUZAN HOCA:** What about max service ownership validations? (Instead can we have a credit limit?)
 
 ## Create Event
-A User goes to the "Create Event" page, enters the title, location, time, participant limit. User also tags her/his Event, using tags from Wikidata / Tag Service (What happens if problems occur with Wikidata?).
+A User goes to the "Create Event" page, enters the title, location, time, participant limit, requires approval values. User also tags her/his Event, using tags from Wikidata / Tag Service (What happens if problems occur with Wikidata?).
 User submits the Event and the system records it. Activity Stream Service logs the "Event Creation". Notification Service notifies Users, who probably want to know about the created event.
 
 **Q:** What happens if problems occur with Wikidata when the Tag Service requests?
