@@ -46,6 +46,9 @@ User submits the Event and the system records it. Activity Stream Service logs t
 
 **Q:** What about max service ownership validations?
 
+**ASK TO SUZAN HOCA:** First Come First Served? Should we consider any option for Assign/FCFS?
+
+
 ## Take Service
 A User views offered services that are relevant to her/his profile. The User requests attendance. Credit Service validates whether the User has sufficient credits to attend the service. If the service requires approval of its Owner, the system creates an Attendance Request, and its status is "Waiting for Approval". Activity Stream Service logs the User's Attendance Request to the service. Notification Service notifies the service owner. The service owner approves the Attendance Request coming from the User. Credit Service validates whether the User has sufficient credits to attend the service. If so, the Credit Service collects the required amount of credit and updates the User's total credit. Activity Stream Service logs the service owner's approval of the User's attendance request. Notification Service notifies the User regarding the approval of her/his Attendance Request to the Service. Notification Service notifies the followers of the User regarding the service attendance of the User.
 
