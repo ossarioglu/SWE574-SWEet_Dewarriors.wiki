@@ -30,8 +30,10 @@ A User clicks the logout. Then the system clears her/his session data stored in 
 A User goes to the "Create Service" page, enters the title, location, time, participant limit, credits, requires approval values. User also tags her/his Service, using tags from Wikidata / Tag Service.
 User submits the Service and the system records it. Activity Stream Service logs the "Service Creation". Notification Service notifies Users, who probably want to know about the created service.
 
-**Q:** What happens if problems occur with Wikidata when the Tag Service requests? 
+**Q:** What happens if problems occur with Wikidata when the Tag Service requests?
+
 **Q:** Who are the users that probably want to know about a created service? 
+
 **Q:** What about max service ownership validations? 
 
 ## Create Event
