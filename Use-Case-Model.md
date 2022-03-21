@@ -24,7 +24,7 @@ A person without an account visits the system. She/He enters her/his first name,
 A User visits the system and enters her/his credentials, which are email and password. The system validates the credentials of the User and the User is authenticated. Activity Stream Service logs the "User's login".
 
 ## Logout User
-A User clicks the logout. Then the system clears her/his session data stored in the system. Activity Stream Service logs the "User's logout".
+A User requests for logging out. Then the system clears her/his session data stored in the system. Activity Stream Service logs the "User's logout".
 
 ## Create Service
 A User goes to the "Create Service" page, enters the title, location, time, participant limit, credits, cancellation deadline. User also tags her/his Service, using tags from Wikidata / Tag Service.
