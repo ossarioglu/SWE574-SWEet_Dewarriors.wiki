@@ -51,7 +51,8 @@
 |Admins shall be able to solve the software related problems.|||x||
 |Admins shall be able to see all the conflicts as well as private details of each user.|x||x||
 |According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.|x||||
-|As 2nd version, delegation to some users is possible according to good-will.|x||||
+|**New Requirement**|||||
+|Admin can promote new comers' events in the system|x|x|x|x|
 
 ## Features of System:
 |**Platform Principles** | **Osman** | **Gökhan** | **Zahra** | **Sabri** |
