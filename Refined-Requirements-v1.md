@@ -64,9 +64,9 @@
 |Community system shall compensate the half amount of the service cost for members who attend a newcomer's first two services.||AGREE|||
 |A new member shall initially have 5 hours to take services (could be parametric, and be updated by admin as needed)|x|x|x|x|
 |User can be only at one event at the same time (no double-booking)|x|x|x|x|
-|Users shall only be able to offer services, whenever their credits had been reseted by the admin.|||x||
+|Users shall only be able to offer services, whenever their credits had been reseted by the admin after punishment.|||x||
 |Users shall not be able to request for joining an offered service in case they do not have enough credit.|x||x||
-|Credit limit is max 15 hours, so credits can be between 0 to 15.|x|x|x|x|
+|Credit limit is max 15 hours, so credits can be between 0 to 15. If user have 15 credits, he/she cannot offer new service.|x|x|x|x|
 |Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)|x||x||
 ||||||
 |**Service Creation (offering and event) and Amendments**| **Osman** | **Gökhan** | **Zahra** | **Sabri** |
