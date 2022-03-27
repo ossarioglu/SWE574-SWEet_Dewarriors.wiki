@@ -23,3 +23,5 @@ This Object Construct identifies the primary object of the activity. An Activity
 - Target: (Optional) The object to which the activity was performed.
 
 The target of an activity is an Object Construct that represents the object to which the activity was performed. The exact meaning of an activity’s target is dependent on the verb of the activity, but will often be the object of the English preposition “to”. 
+
+Tutorial: [Implementing Activity Stream](https://impythonist.wordpress.com/2015/01/18/implementing-activity-streams-in-django-web-framework/)
