@@ -65,5 +65,5 @@
 
 **Research**
 
-* [How to use Git](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-Case-Model)
+* [How to use Git](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/GIT)
 
