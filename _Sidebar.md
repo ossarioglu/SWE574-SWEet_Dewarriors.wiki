@@ -59,4 +59,11 @@
 **Use-Case Model**
 
 * [Use-Case Model](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-Case-Model)
+***
+
+ <img src="https://cdn.icon-icons.com/icons2/2338/PNG/512/research_icon_142638.png" width="70" height="70"> 
+
+**Research**
+
+* [How to use Git](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-Case-Model)
 
