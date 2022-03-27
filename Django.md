@@ -30,3 +30,24 @@
 OR
 
 `django-admin startproject projectName`
+
+**Create an app**
+Project runs at server at 127.0.0.1:8000 as default
+`cd projectName`
+
+`python manage.py startapp appName`
+
+**Run Project at Local Host**
+
+`cd projectName`
+
+`python manage.py runserver`
+
+**Manage Database**
+In order to use databases, you need to migrate
+
+_CREATE ADMIN_	`python3 manage.py createsuperuser`
+
+_MIGRATION_	`python3 manage.py migrate`ü
+
+_AFTER UPDATES_	`python3 manage.py makemigrations`
