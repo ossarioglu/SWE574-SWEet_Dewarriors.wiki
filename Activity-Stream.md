@@ -4,7 +4,7 @@ Package: [django-activity-stream](https://django-activity-stream.readthedocs.io/
 
 # Architectural Concept
 
-(https://raw.githubusercontent.com/ossarioglu/SWE574-SWEet_Dewarriors/main/Documents/assets/activity-stream.png)
+![](https://raw.githubusercontent.com/ossarioglu/SWE574-SWEet_Dewarriors/main/Documents/assets/activity-stream.png)
 
 # Basic Definitions
 
