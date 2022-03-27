@@ -66,5 +66,5 @@
 **Research**
 
 * [How to use Git](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/GIT)
-* [How to start a project with Django](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/GIT)
-* [How to Dockerize a project](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/GIT)
+* [How to start a project with Django](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Django)
+* [How to Dockerize a project]()
