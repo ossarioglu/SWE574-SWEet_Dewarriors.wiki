@@ -2,4 +2,4 @@
 
 ## Use Case Diagram
 
-<img width="775" alt="image" src="https://user-images.githubusercontent.com/92673495/160443415-abaf70a7-3363-4513-be79-1165de1ada14.png">
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/92673495/160445668-146a4147-d05a-4fd3-894b-e5f7fdb0ed39.png">
