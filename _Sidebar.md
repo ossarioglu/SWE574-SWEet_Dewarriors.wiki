@@ -48,7 +48,7 @@
 
 **Mockups**
 
-* [Mockups](https://github.com/ossarioglu/SWE574-Group2/wiki/Mockups)
+* [Mockups & Scenarios](https://github.com/ossarioglu/SWE574-Group2/wiki/Mockups)
 * [SWE 573 samples](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Teammates'-mockup-samples)
 ***
 
