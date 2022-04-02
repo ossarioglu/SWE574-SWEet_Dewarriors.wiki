@@ -42,3 +42,5 @@ You need to install psycopg2 at project working area to run Postgres db at your 
                 'PORT': '5432',
 
             } 
+* Migrate the database by running command below at project folder
+`python manage.py migrate`
