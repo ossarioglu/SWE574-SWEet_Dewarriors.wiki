@@ -48,6 +48,6 @@ In order to use databases, you need to migrate
 
 _CREATE ADMIN_	`python3 manage.py createsuperuser`
 
-_MIGRATION_	`python3 manage.py migrate`ü
+_MIGRATION_	`python3 manage.py migrate`
 
 _AFTER UPDATES_	`python3 manage.py makemigrations`
