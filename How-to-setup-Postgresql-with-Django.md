@@ -35,7 +35,7 @@ You need to install psycopg2 at project working area to run Postgres db at your 
 
                 'USER': 'postgres',
 
-                'PASSWORD': '<password>',
+                'PASSWORD': 'postgres',
 
                 'HOST': 'localhost',
 
