@@ -2,7 +2,7 @@
 
 **Create Virtual Environment**
 
-`virtualenv -p python3`
+`virtualenv -p python3 .`
 
 **Activate/Deactivate Virtual Environment**
 
