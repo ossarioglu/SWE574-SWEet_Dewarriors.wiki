@@ -67,4 +67,5 @@
 
 * [How to use Git](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/GIT)
 * [How to start a project with Django](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Django)
+* [How to Setup Postgresql](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/How-to-setup-Postgresql-with-Django)
 * [How to Dockerize a project]()
