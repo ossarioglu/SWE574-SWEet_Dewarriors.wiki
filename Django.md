@@ -30,12 +30,20 @@
 OR
 
 `django-admin startproject projectName`
+Project runs at server at 127.0.0.1:8000 as default
 
 **Create an app**
-Project runs at server at 127.0.0.1:8000 as default
-`cd projectName`
+* In order to create and app you need to run below command at project folder 
 
 `python manage.py startapp appName`
+* Then you need to add this new app into project's settings.py file
+
+`    
+
+     INSTALLED_APPS = [   
+        ...
+        'appName.apps.BaseConfig',
+    ]
 
 **Run Project at Local Host**
 
