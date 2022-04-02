@@ -31,14 +31,14 @@ You need to install psycopg2 at project working area to run Postgres db at your 
 
                 'ENGINE': 'django.db.backends.postgresql',
 
-                'NAME': ‘<db_name>’,
+                'NAME': ‘sharity’,
 
-                'USER': '<db_username>',
+                'USER': 'postgres',
 
                 'PASSWORD': '<password>',
 
-                'HOST': '<db_host>',
+                'HOST': 'localhost',
 
-                'PORT': '<db_port>',
+                'PORT': '5432',
 
             } 
