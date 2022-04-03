@@ -8,4 +8,35 @@
 
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/161415259-127281ed-8e3d-462a-ab60-2ead183a918f.png">
 
+## Sequence Diagram
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436070-ddad4bdd-38ea-4de4-a5ec-8a2ffbaa2bff.jpg">
+
+***
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436133-2b14be2a-2488-411b-b183-6df7919f159a.jpg">
+
+***
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436136-ff484590-670d-4a90-8154-0bd0ae565ce4.jpg">
+
+***
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436170-2e4a1447-f36d-4f14-987c-f767687bdfc3.jpg">
+
+***
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436176-c4b5099b-e01a-4463-ab96-c9bb1257537a.jpg">
+
+***
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436239-2842541f-491c-49e5-8787-10cdb18d0dc0.jpg">
+
+***
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436246-9901ba3b-30d4-438b-94c3-182bf67a8b2e.jpg">
+
+
+
+
 
