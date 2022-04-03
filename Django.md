@@ -59,3 +59,8 @@ _CREATE ADMIN_	`python3 manage.py createsuperuser`
 _MIGRATION_	`python3 manage.py migrate`
 
 _AFTER UPDATES_	`python3 manage.py makemigrations`
+
+**Objects having pictures on it**
+In order to migrate any objects into database having imageField, you need to install "**Pillow**" into project with command below:
+
+`python -m pip install Pillow`
