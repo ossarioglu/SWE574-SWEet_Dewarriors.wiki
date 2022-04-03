@@ -24,3 +24,40 @@ You need 3 files to containerize your project.
    ` WORKDIR /usr/src/app`     
    ` COPY . .`     
    ` RUN pip install -r requirements.txt`     
+
+* **docker-compose.yml** : If you have dependencies between different images, you need to create docker-compose file. In our case, we need PostgreSQL image and our app's image to connects each other. 
+   * services: all containers should be defined here. (In our example, sharity and pgdb)
+   * build: This defines location of build file that image needs to be build (location of Dockerfile: "." means same directory)
+   * container_name: Name of the container we will interrelate
+   * command: Script to run at this container
+   * depends_on: This is for defining dependency
+   * volumes: location of app at images to run 
+
+   Below is a sample file:
+
+
+   `version: "3.9"`         
+   `services:`        
+   `    sharity:`        
+   `        build: .`        
+   `        container_name: sharity`        
+   `        command: python manage.py runserver 0.0.0.0:80`        
+   `        volumes:`        
+   `            - .:/usr/src/app`        
+   `        ports:`        
+   `            - "80:80"`        
+   `        depends_on:`        
+   `            - pgdb`        
+   `    pgdb:`        
+   `        image: postgres`        
+   `        container_name: pgdb`        
+   `        environment:`        
+   `            - POSTGRES_DB=postgres`        
+   `            - POSTGRES_USER=postgres`        
+   `            - POSTGRES_PASSWORD=postgres`        
+   `        volumes:`        
+   `            - pgdata:/var/lib/postgresql/data/`        
+   `volumes:`        
+   `    pgdata:`        
+
+
