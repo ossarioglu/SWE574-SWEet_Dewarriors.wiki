@@ -33,7 +33,7 @@ You need 3 files to containerize your project.
    * depends_on: This is for defining dependency
    * volumes: location of app at images to run 
 
-   Below is a sample file:
+   Below is a sample file for an app called "sharity":
 
 
    `version: "3.9"`         
@@ -60,4 +60,47 @@ You need 3 files to containerize your project.
    `volumes:`        
    `    pgdata:`        
 
+# Dockerizing your project:
 
+* Firsly, open Docker Desktop app, it should be running during dockerization.
+* Then, go to project folder having Docker files via terminal.
+* Run build command below:
+
+  `docker-compose up -d --build`
+
+* In your Django project, you need to update DATABASE settings to connect to containerized Postgres database as follows:
+
+`DATABASES = {`    
+    `'default': {`     
+        `'ENGINE': 'django.db.backends.postgresql',`    
+        `'NAME': 'postgres',`    
+        `'USER': 'postgres',`    
+        `'PASSWORD': 'postgres',`    
+        `'HOST': 'pgdb',`    
+        `'PORT': 5432,`    
+    `}`     
+`}`     
+
+* After your container is built. You need to migrate your database into your project.
+
+  `docker-compose run YOURAPP  python manage.py migrate`  
+
+* You can create an admin user at your project with command below 
+
+  `docker-compose run YOURAPP  python manage.py createsuperuser`
+
+* In a general way, if you want to run any command at your containers projects folder, you run command as below:
+  `docker-compose run YOURAPP  COMMAND_SCRIPT`
+
+* You start and stop container after making modifications on your code as follows:
+
+  `docker-compose up`       
+  `docker-compose down`
+
+* In case you want to reach containerized image that your app is running, you can run command below
+
+  `docker exec -it YOURAPP bash`  
+
+* Same logic for reaching Postgres Image
+
+   `docker exec -it pgdb bash ` 
