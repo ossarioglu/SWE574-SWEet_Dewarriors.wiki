@@ -4,13 +4,13 @@
    * [Use Case Diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#use-case-diagram)
    * [Class Diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#class-diagram)
    * [Sequence Diagrams](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Login to Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Create an offer](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Apply for and offer](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Handshake for an offer provider](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Handshake for participant](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Friend Request](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
-        * [Searching](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
+        * [Login to Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#login-to-platform)
+        * [Create an offer](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#create-an-offer)
+        * [Apply for and offer](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#apply-for-and-offer)
+        * [Handshake for an offer provider](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#handshake-for-an-offer-provider)
+        * [Handshake for participant](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#handshake-for-participant)
+        * [Friend Request](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#friend-request)
+        * [Searching](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#searching)
 
 ## Use Case Diagram
 
