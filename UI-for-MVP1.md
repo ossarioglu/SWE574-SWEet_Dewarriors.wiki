@@ -1,4 +1,3 @@
-# UI pages for MVP1:
 
 ## Landing Page
 
