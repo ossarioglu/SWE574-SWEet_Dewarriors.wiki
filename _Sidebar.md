@@ -37,7 +37,7 @@
  <img src="https://media.istockphoto.com/vectors/bar-chart-3d-effect-drawing-vector-id1153640369?k=20&m=1153640369&s=612x612&w=0&h=1ptmIU-t8ma0YmlobZbLGgEVX4vL_hitaebYZIgGQ4o=" width="60" height="60"> 
 
 
-**UML Diagrams**
+**Design Diagrams**
 
 * [All Diagrams](https://github.com/ossarioglu/SWE574-Group2/wiki/Diagrams) 
 
