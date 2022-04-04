@@ -84,7 +84,6 @@
 1. Credit limit is max 15 hours, so credits can be between 0 to 15. If user have 15 credits, he/she cannot offer new service.
 1. Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)
 1. Time and location service should work (given distance to given location) for searching activities
-1. W3C Activity streams standards should be used to represent events such as when somebody has done something
 
 
 
@@ -200,4 +199,5 @@
 ### Timeline Management
 1. Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.
 1. Cancelled events shall be able to be seen on the timeline with the status canceled.
+1. W3C Activity streams standards should be used to represent events such as when somebody has done something
 
