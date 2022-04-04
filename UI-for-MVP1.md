@@ -1,5 +1,9 @@
 # UI pages for MVP1:
 
+## Landing Page
+
+![WhatsApp Image 2022-04-03 at 23 24 25](https://user-images.githubusercontent.com/60520606/161486836-99ece1f7-d7bb-49e7-b599-e0d81207537f.jpeg)
+
 ## Register Page
 
 ![WhatsApp Image 2022-04-03 at 23 25 26](https://user-images.githubusercontent.com/60520606/161486829-c979c9ec-4458-432b-a41c-ac0c83cccfb8.jpeg)
@@ -15,8 +19,4 @@
 ## Create Event Page
 
 ![WhatsApp Image 2022-04-03 at 23 24 42](https://user-images.githubusercontent.com/60520606/161486833-f14af2e3-8d77-4825-a514-7fd4948e5117.jpeg)
-
-## Landing Page
-
-![WhatsApp Image 2022-04-03 at 23 24 25](https://user-images.githubusercontent.com/60520606/161486836-99ece1f7-d7bb-49e7-b599-e0d81207537f.jpeg)
 
