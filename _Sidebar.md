@@ -56,6 +56,7 @@
 
 * [Mockups & Scenarios](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Mockups-&-Scenarios)
 * [SWE 573 samples](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Teammates'-mockup-samples)
+* [UI Design for MVP1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/UI-for-MVP1)
 ***
 
 
