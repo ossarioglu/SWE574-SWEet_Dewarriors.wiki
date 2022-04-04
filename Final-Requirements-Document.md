@@ -31,12 +31,16 @@
 1. Master Event Organizer badge shall be deserved after organizing 30+ events.
 1. Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
 1. Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
+1. There needs to be a small bonus for people who takes offers from new comers
+
+
 ## Administration of Platform:
 1. A group of moderators will be assigned as admin at first.
 1. Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
 1. Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
+1. If there is inappropriate things in services, users can report and admins can set it as invisible.
 1. Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
-1. Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
+1. Admin shall be able to reset the users’ credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
 1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
 1. Admins shall be able to manually add a user in case there is a problem with her/his account.
 1. Admins shall be able to manually remove a user.
@@ -44,6 +48,14 @@
 1. Admins shall be able to see all the conflicts as well as private details of each user.
 1. According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.
 1. Admin can promote new comers' events in the system
+1. Admin shall have a dashboard to view activities at system.
+     * How may users
+     * How may logins
+     * How may activity in system
+     * Compare situations in interval of times in Graphs with fancy looking
+     * Customizable time interval selection as default week
+1. Admin applies Showcase (featured) services that they don’t have attention, and nobody noticed for promoting them
+1. Admin manages inappropriate service flag (inactive - in visible)
 
 ## Features of System:
 ### Platform Principles
@@ -58,6 +70,10 @@
 1. Users shall not be able to request for joining an offered service in case they do not have enough credit.
 1. Credit limit is max 15 hours, so credits can be between 0 to 15. If user have 15 credits, he/she cannot offer new service.
 1. Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)
+1. Time and location service should work (given distance to given location) for searching activities
+1. W3C Activity streams standards should be used to represent events such as when somebody has done something
+
+
 
 ### Service Creation (offering and event) and Amendments
 
@@ -71,6 +87,9 @@
     * Duration of services shall be based on hours.
     * Services shall have content.
     * Services shall have a participation limit.
+    * Deadline feature
+         * DL for apply
+         * Editing DL - notification for editing (last 24 hours no edit)
 1. Users will be able to edit their services
 1. Users will be able to delete their services
 1. Users shall be able to customize deadline for cancelation on their offered services.
@@ -88,6 +107,9 @@
     * Events shall have a weekly/monthly/yearly/one-time repetition term.
     * Events shall have participants.
     * Events shall have an optional participant limit.
+    * Deadline feature
+         * DL for apply
+         * Editing DL - notification for editing (last 24 hours no edit)
 1. In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser
 1. Users shall not get any punishments for not showing up to the events.
 1. Events shall have a rate.
@@ -106,6 +128,11 @@
 1. Platform offers services according to availability of time credits after user searches events in system.
 1. Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.
 1. Services searched but not found by members shall be displayed on a board to whole members.
+1. Search shall have a "Recommendation Feature":
+     * Services that may be interesting for me
+     * Start with profile, and track user behaviors, compare similar users having similar behaviors, and use data for recommendation.
+     * Recommendation success algorithm (Like and take the service) checks whether you like the recommendations 
+1.Search results, shall be a mixture of new comers offer and others.
 
 ### Profile Management and Friendship
 1. Members shall be able to follow each other.
@@ -122,9 +149,11 @@
 1. Members shall be able to send emails to each other via the application.
 1. Members shall be able to see each person’s and each activity’s reviews and rates.
 1. Users shall be able to exchange contact information after agreeing on a service.
+1. History of services (what services are offered) should be reached at my own activities (Activity Log)
+1. Recent activities of following users shall be viewed as  who’s editing, who is active with W3C activity stream standard (When somebody is doing something)
 
 ### Notification
-1. System should notifications when any transaction happens about user related features
+1. System should notifications when any transaction happens about user related features, Notification service works for entire system
 1. Participant members of the event shall be notified when the event owner cancels the event.
 1. Members shall be notified of the upcoming events they participate in.
 1. Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
