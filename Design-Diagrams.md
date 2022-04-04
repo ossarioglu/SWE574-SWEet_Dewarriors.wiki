@@ -1,5 +1,10 @@
 # Diagrams
 
+## Table of Contents:
+   * [Use Case Diagram](df)
+   * [Class Diagram](df)
+   * [Sequence Diagrams](df)
+
 ## Use Case Diagram
 
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/92673495/160445668-146a4147-d05a-4fd3-894b-e5f7fdb0ed39.png">
@@ -8,7 +13,7 @@
 
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/161415259-127281ed-8e3d-462a-ab60-2ead183a918f.png">
 
-## Sequence Diagram
+## Sequence Diagrams
 
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/68889066/161436070-ddad4bdd-38ea-4de4-a5ec-8a2ffbaa2bff.jpg">
 
