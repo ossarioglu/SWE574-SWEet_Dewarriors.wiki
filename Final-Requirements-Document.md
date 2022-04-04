@@ -1,13 +1,13 @@
 ## Membership and Registration:
-* Authenticated users can use the platform. Members, who are real people, form the community.
-* Guests users can monitor the most popular upcoming public events, recent events, what kind of services provided, basic offerings and what's going on at society.
-* Guests shall be able to search for services, events, members, locations.
-* Guests shall not be able to see members participating in the events.
-* Guests shall not be able to attend public events accepting limited members.
-* Guests shall not be able to officially attend public events accepting unlimited people.
-* Guests shall see registration advice to the application.
-* In order to be authenticated, users should follow a sign-up process.
-* Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.
+1. Authenticated users can use the platform. Members, who are real people, form the community.
+1. Guests users can monitor the most popular upcoming public events, recent events, what kind of services provided, basic offerings and what's going on at society.
+1. Guests shall be able to search for services, events, members, locations.
+1. Guests shall not be able to see members participating in the events.
+1. Guests shall not be able to attend public events accepting limited members.
+1. Guests shall not be able to officially attend public events accepting unlimited people.
+1. Guests shall see registration advice to the application.
+1. In order to be authenticated, users should follow a sign-up process.
+1. Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.
     * Valid email address and password
     * Username
     * First name
@@ -15,93 +15,90 @@
     * Mobile phone number.
     * Personal interests and skills with information on "What do you know or good at?", "What would you like to learn or interested in?"
     * A short bio
-    * - Location
+    * Location
     * Picture is an optional field, maybe beneficial for attacking users for your services, or getting service.
-* Members shall receive a verification email after registration.
-* System shall not have any approval pending process which means everyone can join the community.
-* Members will have 5 gift credits for the signup
-* Members shall be able to log in by email and password.
-* Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.
-* General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior
-* Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.
+1. Members shall receive a verification email after registration.
+1. System shall not have any approval pending process which means everyone can join the community.
+1. Members will have 5 gift credits for the signup
+1. Members shall be able to log in by email and password.
+1. Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.
+1. General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior
+1. Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.
+1. "New Comers" to systems are promoted by reminders.
+1. There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.
+1. Application shall keep personal data properly in accordance with KVKK
+1. Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
+1. Master Event Organizer badge shall be deserved after organizing 30+ events.
+1. Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
+1. Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
+## Administration of Platform:
+1. A group of moderators will be assigned as admin at first.
+1. Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
+1. Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
+1. Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
+1. Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
+1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
+1. Admins shall be able to manually add a user in case there is a problem with her/his account.
+1. Admins shall be able to manually remove a user.
+1. Admins shall be able to solve the software related problems.
+1. Admins shall be able to see all the conflicts as well as private details of each user.
+1. According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.
+1. Admin can promote new comers' events in the system
 
-* "New Comers" to systems are promoted by reminders.
-* There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.
-* Application shall keep personal data properly in accordance with KVKK
+## Features of System:
+### Platform Principles
 
-* Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
-* Master Event Organizer badge shall be deserved after organizing 30+ events.
-* Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
-* Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
-Administration of Platform:
-Requirements
-A group of moderators will be assigned as admin at first.
-Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
-Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
-Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
-Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
-Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
-Admins shall be able to manually add a user in case there is a problem with her/his account.
-Admins shall be able to manually remove a user.
-Admins shall be able to solve the software related problems.
-Admins shall be able to see all the conflicts as well as private details of each user.
-According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.
+1. Platform will be a web application having frontend and backend.
+1. System should be capable of giving service for millions of users. As prototype, capacity for fewer is ok.
+1. The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.
+1. The currency of the community is hour. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take service and they earn hours when they provide a service.
+1. A new member shall initially have 5 hours to take services (could be parametric, and be updated by admin as needed)
+1. User can be only at one event at the same time (no double-booking)
+1. Users shall only be able to offer services, whenever their credits had been reseted by the admin after punishment.
+1. Users shall not be able to request for joining an offered service in case they do not have enough credit.
+1. Credit limit is max 15 hours, so credits can be between 0 to 15. If user have 15 credits, he/she cannot offer new service.
+1. Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)
 
-Admin can promote new comers' events in the system
-Features of System:
-Platform Principles
-Platform will be a web application having frontend and backend.
-System should be capable of giving service for millions of users. As prototype, capacity for fewer is ok.
-The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.
-The currency of the community is hour. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take service and they earn hours when they provide a service.
+### Service Creation (offering and event) and Amendments
 
-A new member shall initially have 5 hours to take services (could be parametric, and be updated by admin as needed)
-User can be only at one event at the same time (no double-booking)
-Users shall only be able to offer services, whenever their credits had been reseted by the admin after punishment.
-Users shall not be able to request for joining an offered service in case they do not have enough credit.
-Credit limit is max 15 hours, so credits can be between 0 to 15. If user have 15 credits, he/she cannot offer new service.
-Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)
+1. Users can offer services to other signed community members by creating offerings in system.
+1. Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.
+1. Services categories' shall be created by the service category entries of members.
+    * Services shall have a title.
+    * Services shall have a location.
+    * Services shall have a description.
+    * Services shall have duration.
+    * Duration of services shall be based on hours.
+    * Services shall have content.
+    * Services shall have a participation limit.
+1. Users will be able to edit their services
+1. Users will be able to delete their services
+1. Users shall be able to customize deadline for cancelation on their offered services.
+1. Users shall lose credits for canceling the offered or taken service on a due date.
+1. Service offerer shall be able to set a deadline for requesting to join her/his offered activity.
+1. When a service is canceled by its owner, credits paid by the participant members shall be refunded to them.
+1. When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted with the credit of service.
+1. Cancelled services shall be able to be seen on the timeline with the status canceled.
+1. Users can create social events as a non-credit activity.
+    * Events shall have a location.
+    * Events shall have a title.
+    * Events shall have a description.
+    * Events shall have a start date.
+    * Events shall have an end date.
+    * Events shall have a weekly/monthly/yearly/one-time repetition term.
+    * Events shall have participants.
+    * Events shall have an optional participant limit.
+1. In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser
+1. Users shall not get any punishments for not showing up to the events.
+1. Events shall have a rate.
+1. Users shall be able to create events with time, location, duration and optionally number of people allowed.
+1. Services shall have a rate.
+1. Users shall be able to offer services together.
+1. Users can create an offering as a group-event, however, user doesn't get total time credits of all participants.
+1. Events shall have privacy options with options public/private.
+1. Events shall have an optional participant picking option.
 
-Service Creation (offering and event) and Amendments
-Users can offer services to other signed community members by creating offerings in system.
-Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.
-Services categories' shall be created by the service category entries of members.
-- Services shall have a title.
-- Services shall have a location.
-- Services shall have a description.
-- Services shall have duration.
-- Duration of services shall be based on hours.
-- Services shall have content.
-- Services shall have a participation limit.
-Users will be able to edit their services
-Users will be able to delete their services
-Users shall be able to customize deadline for cancelation on their offered services.
-Users shall lose credits for canceling the offered or taken service on a due date.
-Service offerer shall be able to set a deadline for requesting to join her/his offered activity.
-When a service is canceled by its owner, credits paid by the participant members shall be refunded to them.
-When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted with the credit of service.
-Cancelled services shall be able to be seen on the timeline with the status canceled.
-Users can create social events as a non-credit activity.
-- Events shall have a location.
-- Events shall have a title.
-- Events shall have a description.
-- Events shall have a start date.
-- Events shall have an end date.
-- Events shall have a weekly/monthly/yearly/one-time repetition term.
-- Events shall have participants.
-- Events shall have an optional participant limit.
-In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser
-Users shall not get any punishments for not showing up to the events.
-
-Events shall have a rate.
-Users shall be able to create events with time, location, duration and optionally number of people allowed.
-Services shall have a rate.
-Users shall be able to offer services together.
-Users can create an offering as a group-event, however, user doesn't get total time credits of all participants.
-Events shall have privacy options with options public/private.
-Events shall have an optional participant picking option.
-
-Search
+### Search
 Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.
 The search function shall not work case sensitive.
 Users can filter the search result by providing filter areas like credits date etc.
