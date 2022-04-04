@@ -99,64 +99,63 @@
 1. Events shall have an optional participant picking option.
 
 ### Search
-Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.
-The search function shall not work case sensitive.
-Users can filter the search result by providing filter areas like credits date etc.
-Users shall filter search results with type.
-Platform offers services according to availability of time credits after user searches events in system.
-Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.
-Services searched but not found by members shall be displayed on a board to whole members.
+1. Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.
+1. The search function shall not work case sensitive.
+1. Users can filter the search result by providing filter areas like credits date etc.
+1. Users shall filter search results with type.
+1. Platform offers services according to availability of time credits after user searches events in system.
+1. Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.
+1. Services searched but not found by members shall be displayed on a board to whole members.
 
-Profile Management and Friendship
-Members shall be able to follow each other.
-Members shall be able to see their following and follower members.
-Members shall have a page, on which their services are represented.
-Members shall be able to see upcoming and past events.
-Members shall be able to see attendees of upcoming and past events.
-Members shall be able to see the services offered by their following friends.
-Members shall be able to see the activities and events, taken by their following friends.
-Members shall be able to see the activities that might be interesting to them based on their profiles.
-Members shall have an option for not sharing their joint activities with others.
-Members shall be able to see services offered by new comers.
-Members shall be able to send messages to each other via the application.
-Members shall be able to send emails to each other via the application.
-Members shall be able to see each person’s and each activity’s reviews and rates.
-Users shall be able to exchange contact information after agreeing on a service.
+### Profile Management and Friendship
+1. Members shall be able to follow each other.
+1. Members shall be able to see their following and follower members.
+1. Members shall have a page, on which their services are represented.
+1. Members shall be able to see upcoming and past events.
+1. Members shall be able to see attendees of upcoming and past events.
+1. Members shall be able to see the services offered by their following friends.
+1. Members shall be able to see the activities and events, taken by their following friends.
+1. Members shall be able to see the activities that might be interesting to them based on their profiles.
+1. Members shall have an option for not sharing their joint activities with others.
+1. Members shall be able to see services offered by new comers.
+1. Members shall be able to send messages to each other via the application.
+1. Members shall be able to send emails to each other via the application.
+1. Members shall be able to see each person’s and each activity’s reviews and rates.
+1. Users shall be able to exchange contact information after agreeing on a service.
 
-Notification
-System should notifications when any transaction happens about user related features
-Participant members of the event shall be notified when the event owner cancels the event.
-Members shall be notified of the upcoming events they participate in.
-Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
+### Notification
+1. System should notifications when any transaction happens about user related features
+1. Participant members of the event shall be notified when the event owner cancels the event.
+1. Members shall be notified of the upcoming events they participate in.
+1. Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
 
-Request and Assignment
-Users should apply for services. They can apply multiple times, however their application is limited according to their credits.
-When users apply, their credit is blocked for the amount required for offering.
-There is an approval process for offering users. He/she checks applications and decide on user to get service.
-Users can decline its service attendees
-If user is not selected for offering, his/her blocked credit is returned back to user.
-Appointments can be cancelled affecting reputation point.
-Users can list their service attendees
+### Request and Assignment
+1. Users should apply for services. They can apply multiple times, however their application is limited according to their credits.
+1. When users apply, their credit is blocked for the amount required for offering.
+1. There is an approval process for offering users. He/she checks applications and decide on user to get service.
+1. Users can decline its service attendees
+1. If user is not selected for offering, his/her blocked credit is returned back to user.
+1. Appointments can be cancelled affecting reputation point.
+1. Users can list their service attendees
 
-Handshaking
-After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.
-- punctuality of participation: ontime / late / cancel
-- content
-- personal views
-Members shall be able to vote for an event between scores 1 and 5.
-Reputation point of members shall be the average rate of all services and events a member owns.
-Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.
-Reputation scoring is based on whether service is taken/given. If a user doesn't follow a scheduled appointment, or cancel last minute, reputation score is decreased.
+### Handshaking
+1. After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.
+   * punctuality of participation: ontime / late / cancel
+   * content
+   * personal views
+1. Members shall be able to vote for an event between scores 1 and 5.
+1. Reputation point of members shall be the average rate of all services and events a member owns.
+1. Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.
+1. Reputation scoring is based on whether service is taken/given. If a user doesn't follow a scheduled appointment, or cancel last minute, reputation score is decreased.
+1. Members shall be able to vote for events they attended.
+1. Members shall be able to vote for services they attended.
+1. Members shall be able to comment for services they receive.
+1. Voting for services members receive shall be optional.
+1. Voting for events members attend shall be optional.
+1. Commenting on services members receive shall be optional.
+1. Commenting on events members attend shall be optional.
 
-Members shall be able to vote for events they attended.
-Members shall be able to vote for services they attended.
-Members shall be able to comment for services they receive.
-Voting for services members receive shall be optional.
-Voting for events members attend shall be optional.
-Commenting on services members receive shall be optional.
-Commenting on events members attend shall be optional.
-
-Timeline Management
-Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.
-Cancelled events shall be able to be seen on the timeline with the status canceled.
+### Timeline Management
+1. Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.
+1. Cancelled events shall be able to be seen on the timeline with the status canceled.
 
