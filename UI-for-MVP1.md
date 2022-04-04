@@ -12,11 +12,11 @@
 
 ![WhatsApp Image 2022-04-03 at 23 24 56](https://user-images.githubusercontent.com/60520606/161486832-35f97df5-fcba-4eb7-bcbf-1311f84f40a7.jpeg)
 
-## Register Page
+## Create Event Page
 
 ![WhatsApp Image 2022-04-03 at 23 24 42](https://user-images.githubusercontent.com/60520606/161486833-f14af2e3-8d77-4825-a514-7fd4948e5117.jpeg)
 
-## Create Event Page
+## Landing Page
 
 ![WhatsApp Image 2022-04-03 at 23 24 25](https://user-images.githubusercontent.com/60520606/161486836-99ece1f7-d7bb-49e7-b599-e0d81207537f.jpeg)
 
