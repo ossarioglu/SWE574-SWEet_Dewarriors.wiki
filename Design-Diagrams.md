@@ -1,9 +1,9 @@
 # Diagrams
 
 ## Table of Contents:
-   * [Use Case Diagram](df)
-   * [Class Diagram](df)
-   * [Sequence Diagrams](df)
+   * [Use Case Diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#use-case-diagram)
+   * [Class Diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#class-diagram)
+   * [Sequence Diagrams](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#sequence-diagrams)
 
 ## Use Case Diagram
 
