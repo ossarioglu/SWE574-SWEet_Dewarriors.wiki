@@ -4,7 +4,9 @@
 
 
 
-**Wiki [Home](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+**Wiki 
+[Home](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+[MVP1 Demo](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/MV1-Demo-Flow)**
 
 
 ***
