@@ -49,27 +49,28 @@
 
 
 ## Administration of Platform:
-1. A group of moderators will be assigned as admin at first.
-1. Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
-1. Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
-1. If there is inappropriate things in services, users can report and admins can set it as invisible.
-1. Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
-1. Admin shall be able to reset the users’ credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
-1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
-1. Admins shall be able to manually add a user in case there is a problem with her/his account.
-1. Admins shall be able to manually remove a user.
-1. Admins shall be able to solve the software related problems.
-1. Admins shall be able to see all the conflicts as well as private details of each user.
-1. According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.
-1. Admin can promote new comers' events in the system
-1. Admin shall have a dashboard to view activities at system.
-     * How may users
-     * How may logins
-     * How may activity in system
-     * Compare situations in interval of times in Graphs with fancy looking
-     * Customizable time interval selection as default week
-1. Admin applies Showcase (featured) services that they don’t have attention, and nobody noticed for promoting them
-1. Admin manages inappropriate service flag (inactive - in visible)
+**II.1.** A group of moderators will be assigned as admin at first.  
+**II.2.** Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.  
+**II.3.** Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.  
+**II.4.** If there is inappropriate things in services, users can report and admins can set it as invisible.  
+**II.5.** Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.  
+**II.6.** Admin shall be able to reset the users’ credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.  
+**II.7.** Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.  
+**II.8.** Admins shall be able to manually add a user in case there is a problem with her/his account.  
+**II.9.** Admins shall be able to manually remove a user.  
+**II.10.** Admins shall be able to solve the software related problems.  
+**II.11.** Admins shall be able to see all the conflicts as well as private details of each user.  
+**II.12.** According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.  
+**II.13.** Admin can promote new comers' events in the system.  
+**II.14.** Admin shall have a dashboard to view activities at system.  
+* How may users
+* How may logins
+* How may activity in system
+* Compare situations in interval of times in Graphs with fancy looking
+* Customizable time interval selection as default week
+
+**II.15.** Admin applies Showcase (featured) services that they don’t have attention, and nobody noticed for promoting them.  
+**II.16.** Admin manages inappropriate service flag (inactive - in visible).  
 
 ## Features of System:
 ### Platform Principles
