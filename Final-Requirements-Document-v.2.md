@@ -1,15 +1,15 @@
 ## Table of Contents:
-1. [I.Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#membership-and-registration)
-1. [II.Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#administration-of-platform)
-1. [III.Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#features-of-system)
-   * [A.Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#platform-principles)
-   * [B.Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#service-creation-offering-and-event-and-amendments)
-   * [C.Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#search)
-   * [D.Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#profile-management-and-friendship)
-   * [E.Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#notification)
-   * [F.Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#request-and-assignment)
-   * [G.Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#handshaking)
-   * [H.Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document#timeline-management)
+1. [I.Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#membership-and-registration)
+1. [II.Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#administration-of-platform)
+1. [III.Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#features-of-system)
+   * [A.Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#platform-principles)
+   * [B.Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#service-creation-offering-and-event-and-amendments)
+   * [C.Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#search)
+   * [D.Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#profile-management-and-friendship)
+   * [E.Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#notification)
+   * [F.Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#request-and-assignment)
+   * [G.Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#handshaking)
+   * [H.Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#timeline-management)
 
 ## Membership and Registration:
 1. Authenticated users can use the platform. Members, who are real people, form the community.
