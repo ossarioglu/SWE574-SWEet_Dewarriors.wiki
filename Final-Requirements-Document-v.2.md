@@ -1,50 +1,51 @@
 ## Table of Contents:
-1. [I.Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#membership-and-registration)
-1. [II.Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#administration-of-platform)
-1. [III.Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#features-of-system)
-   * [A.Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#platform-principles)
-   * [B.Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#service-creation-offering-and-event-and-amendments)
-   * [C.Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#search)
-   * [D.Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#profile-management-and-friendship)
-   * [E.Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#notification)
-   * [F.Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#request-and-assignment)
-   * [G.Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#handshaking)
-   * [H.Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#timeline-management)
+1. [I.   Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#membership-and-registration)
+1. [II.  Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#administration-of-platform)
+1. [III. Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#features-of-system)
+   * [A. Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#platform-principles)
+   * [B. Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#service-creation-offering-and-event-and-amendments)
+   * [C. Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#search)
+   * [D. Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#profile-management-and-friendship)
+   * [E. Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#notification)
+   * [F. Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#request-and-assignment)
+   * [G. Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#handshaking)
+   * [H. Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document-v.2#timeline-management)
 
 ## Membership and Registration:
-1. Authenticated users can use the platform. Members, who are real people, form the community.
-1. Guests users can monitor the most popular upcoming public events, recent events, what kind of services provided, basic offerings and what's going on at society.
-1. Guests shall be able to search for services, events, members, locations.
-1. Guests shall not be able to see members participating in the events.
-1. Guests shall not be able to attend public events accepting limited members.
-1. Guests shall not be able to officially attend public events accepting unlimited people.
-1. Guests shall see registration advice to the application.
-1. In order to be authenticated, users should follow a sign-up process.
-1. Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.
-    * Valid email address and password
-    * Username
-    * First name
-    * Last name
-    * Mobile phone number.
-    * Personal interests and skills with information on "What do you know or good at?", "What would you like to learn or interested in?"
-    * A short bio
-    * Location
-    * Picture is an optional field, maybe beneficial for attacking users for your services, or getting service.
-1. Members shall receive a verification email after registration.
-1. System shall not have any approval pending process which means everyone can join the community.
-1. Members will have 5 gift credits for the signup
-1. Members shall be able to log in by email and password.
-1. Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.
-1. General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior
-1. Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.
-1. "New Comers" to systems are promoted by reminders.
-1. There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.
-1. Application shall keep personal data properly in accordance with KVKK
-1. Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
-1. Master Event Organizer badge shall be deserved after organizing 30+ events.
-1. Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
-1. Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
-1. There needs to be a small bonus for people who takes offers from new comers
+**I.1.** Authenticated users can use the platform. Members, who are real people, form the community.  
+**I.2.** Guests users can monitor the most popular upcoming public events, recent events, what kind of services provided, basic offerings and what's going on at society.  
+**I.3.** Guests shall be able to search for services, events, members, locations.   
+**I.4.** Guests shall not be able to see members participating in the events.   
+**I.5.** Guests shall not be able to attend public events accepting limited members.   
+**I.6.** Guests shall not be able to officially attend public events accepting unlimited people.   
+**I.7.** Guests shall see registration advice to the application.   
+**I.8.** In order to be authenticated, users should follow a sign-up process.   
+**I.9.** Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.  
+* Valid email address and password
+* Username
+* First name
+* Last name
+* Mobile phone number.
+* Personal interests and skills with information on "What do you know or good at?", "What would you like to learn or interested in?"
+* A short bio
+* Location
+* Picture is an optional field, maybe beneficial for attacking users for your services, or getting service.
+
+**I.10.** Members shall receive a verification email after registration.  
+**I.11.** System shall not have any approval pending process which means everyone can join the community.  
+**I.12.** Members will have 5 gift credits for the signup  
+**I.13.** Members shall be able to log in by email and password.  
+**I.14.** Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.  
+**I.15.** General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior. 
+**I.16.** Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.  
+**I.17.** "New Comers" to systems are promoted by reminders.  
+**I.18.** There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.  
+**I.19.** Application shall keep personal data properly in accordance with KVKK. 
+**I.20.** Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.  
+**I.21.** Master Event Organizer badge shall be deserved after organizing 30+ events.  
+**I.22.** Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.  
+**I.23.** Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.  
+**I.24.** There needs to be a small bonus for people who takes offers from new comers. 
 
 
 ## Administration of Platform:
