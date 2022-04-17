@@ -50,7 +50,7 @@
 1. There needs to be a small bonus for people who takes offers from new comers
 
 
-## Administration of Platform:
+## B. Administration of Platform:
 1. A group of moderators will be assigned as admin at first.
 1. Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
 1. Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
