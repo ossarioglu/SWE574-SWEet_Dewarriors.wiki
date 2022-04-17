@@ -5,14 +5,14 @@
 
 * C. [Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#features-of-system)
 
-   * a)[Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#platform-principles)
-   * b)[Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#service-creation-offering-and-event-and-amendments)
-   * c)[Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#search)
-   * d)[Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#profile-management-and-friendship)
-   * e)[Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#notification)
-   * f)[Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#request-and-assignment)
-   * g)[Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#handshaking)
-   * h)[Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#timeline-management)
+   * a) [Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#platform-principles)
+   * b) [Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#service-creation-offering-and-event-and-amendments)
+   * c) [Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#search)
+   * d) [Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#profile-management-and-friendship)
+   * e) [Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#notification)
+   * f) [Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#request-and-assignment)
+   * g) [Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#handshaking)
+   * h) [Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#timeline-management)
 
 ## A. Membership and Registration:
 1. Authenticated users shall use the platform.
