@@ -90,7 +90,7 @@
 
 
 
-### Service Creation (offering and event) and Amendments
+### C. b) Service Creation (offering and event) and Amendments
 
 1. Users can offer services to other signed community members by creating offerings in system.
 1. Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.
@@ -135,7 +135,7 @@
 1. Events shall have privacy options with options public/private.
 1. Events shall have an optional participant picking option.
 
-### Search
+### C. c) Search
 1. Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.
 1. The search function shall not work case sensitive.
 1. Users can filter the search result by providing filter areas like credits date etc.
@@ -149,7 +149,7 @@
      * Recommendation success algorithm (Like and take the service) checks whether you like the recommendations 
 1.Search results, shall be a mixture of new comers offer and others.
 
-### Profile Management and Friendship
+### C. d) Profile Management and Friendship
 1. Members shall be able to follow each other.
 1. Members shall be able to see their following and follower members.
 1. Members shall have a page, on which their services are represented.
@@ -167,13 +167,13 @@
 1. History of services (what services are offered) should be reached at my own activities (Activity Log)
 1. Recent activities of following users shall be viewed as  who’s editing, who is active with W3C activity stream standard (When somebody is doing something)
 
-### Notification
+### C. e) Notification
 1. System should notifications when any transaction happens about user related features, Notification service works for entire system
 1. Participant members of the event shall be notified when the event owner cancels the event.
 1. Members shall be notified of the upcoming events they participate in.
 1. Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
 
-### Request and Assignment
+### C. f) Request and Assignment
 1. Users should apply for services. They can apply multiple times, however their application is limited according to their credits.
 1. When users apply, their credit is blocked for the amount required for offering.
 1. There is an approval process for offering users. He/she checks applications and decide on user to get service.
@@ -182,7 +182,7 @@
 1. Appointments can be cancelled affecting reputation point.
 1. Users can list their service attendees
 
-### Handshaking
+### C. g) Handshaking
 1. After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.
    * punctuality of participation: ontime / late / cancel
    * content
@@ -199,7 +199,7 @@
 1. Commenting on services members receive shall be optional.
 1. Commenting on events members attend shall be optional.
 
-### Timeline Management
+### C. h) Timeline Management
 1. Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.
 1. Cancelled events shall be able to be seen on the timeline with the status canceled.
 1. W3C Activity streams standards should be used to represent events such as when somebody has done something
