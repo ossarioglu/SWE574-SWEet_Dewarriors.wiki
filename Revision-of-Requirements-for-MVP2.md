@@ -23,7 +23,7 @@
 1. Guests shall not be able to officially attend public events accepting unlimited people.
 1. Guests shall see registration advice to the application.
 1. Users shall follow a sign-up process to become authenticated.
-1. Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.
+1. Users shall provide the following mandatory fields for the Sign-up process:
     * Valid email address and password
     * Username
     * First name
