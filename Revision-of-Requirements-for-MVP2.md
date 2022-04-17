@@ -1,14 +1,14 @@
 ## Table of Contents:
-* A. [Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#membership-and-registration)
+* A. [Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#a-membership-and-registration)
 
-* B. [Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#administration-of-platform)
+* B. [Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#b-administration-of-platform)
 
-* C. [Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#features-of-system)
+* C. [Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#c-features-of-system)
 
-   * a) [Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#platform-principles)
-   * b) [Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#service-creation-offering-and-event-and-amendments)
-   * c) [Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#search)
-   * d) [Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#profile-management-and-friendship)
+   * a) [Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#c-a-platform-principles)
+   * b) [Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#c-b-service-creation-offering-and-event-and-amendments)
+   * c) [Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#c-c-search)
+   * d) [Profile Management and Friendship](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#c-d-profile-management-and-friendship)
    * e) [Notification](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#notification)
    * f) [Request and Assignment](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#request-and-assignment)
    * g) [Handshaking](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#handshaking)
