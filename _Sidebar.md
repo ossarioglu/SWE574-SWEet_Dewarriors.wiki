@@ -33,6 +33,7 @@
 * [Refined requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Refined-Requirements-v1)
 * [New Semester requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/New-Semester-Requirements-v1)
 * [Final Requirements Document](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Final-Requirements-Document)
+* [Revision of Requirements for MVP2](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2)
 
 ***
 
