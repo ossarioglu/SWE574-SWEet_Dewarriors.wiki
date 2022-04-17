@@ -74,7 +74,7 @@
 1. Admin manages inappropriate service flag (inactive - in visible)
 
 ## C. Features of System:
-### C.a) Platform Principles
+### C. a) Platform Principles
 
 1. Platform will be a web application having frontend and backend.
 1. System should be capable of giving service for millions of users. As prototype, capacity for fewer is ok.
