@@ -12,8 +12,8 @@
    * [Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#timeline-management)
 
 ## A. Membership and Registration:
- A. 1. Authenticated users shall use the platform.
- A. 1. Guest users shall monitor the most popular upcoming public events, recent events, services and offerings. 
+1. Authenticated users shall use the platform.
+1. Guest users shall monitor the most popular upcoming public events, recent events, services and offerings. 
 1. Guests shall be able to search for services, events, members, locations.
 1. Guests shall not be able to see members participating in the events.
 1. Guests shall not be able to attend public events accepting limited members.
