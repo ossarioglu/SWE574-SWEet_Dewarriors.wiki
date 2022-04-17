@@ -1,7 +1,10 @@
 ## Table of Contents:
-A. [Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#membership-and-registration)
-B. [Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#administration-of-platform)
-C. [Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#features-of-system)
+* A. [Membership and Registration](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#membership-and-registration)
+
+* B. [Administration of Platform](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#administration-of-platform)
+
+* C. [Features of System:](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#features-of-system)
+
    * a)[Platform Principles](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#platform-principles)
    * b)[Service Creation (offering and event) and Amendments](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#service-creation-offering-and-event-and-amendments)
    * c)[Search](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#search)
