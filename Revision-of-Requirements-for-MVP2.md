@@ -41,7 +41,8 @@
 1. Users shall be able to report any other user whose behavior is considered offensive.
 1. Admins shall be able to ban any reported user who post offensive arguments, porn, illegal service, and similar unethical behavior.
 1. Some offers given by "New Comer" users shall be promoted.
-1. There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.
+1. The users shall be able to give and recieve "Badges"
+1. There shall be several "Badges" for representing different characteristics of users (example: "Mentor" badged users interact with community, help "new comers" to make new friends).
 1. Application shall keep personal data properly in accordance with KVKK
 1. Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
 1. Master Event Organizer badge shall be deserved after organizing 30+ events.
