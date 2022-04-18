@@ -50,11 +50,8 @@
 1. Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
 
 ## B. Administration of Platform:
-1. A group of moderators will be assigned as admin at first.
-1. Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
+1. Administrator users shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
 1. Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
-1. If there is inappropriate things in services, users can report and admins can set it as invisible.
-1. Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
 1. Admin shall be able to reset the users’ credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
 1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
 1. Admins shall be able to manually add a user in case there is a problem with her/his account.
