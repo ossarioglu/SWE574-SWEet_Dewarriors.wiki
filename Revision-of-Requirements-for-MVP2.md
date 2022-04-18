@@ -48,8 +48,6 @@
 1. Master Event Organizer badge shall be deserved after organizing 30+ events.
 1. Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
 1. Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
-1. There needs to be a small bonus for people who takes offers from new comers
-
 
 ## B. Administration of Platform:
 1. A group of moderators will be assigned as admin at first.
