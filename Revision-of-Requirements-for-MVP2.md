@@ -38,9 +38,9 @@
 1. Members shall be given 5 gift credits at signup
 1. Members shall be able to log in by email and password.
 1. Users shall not be able to sell any products.
-1. General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior
-1. Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.
-1. "New Comers" to systems are promoted by reminders.
+1. Users shall be able to report any other user whose behavior is considered offensive.
+1. Admins shall be able to ban any reported user who post offensive arguments, porn, illegal service, and similar unethical behavior.
+1. Some offers given by "New Comer" users shall be promoted.
 1. There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.
 1. Application shall keep personal data properly in accordance with KVKK
 1. Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
