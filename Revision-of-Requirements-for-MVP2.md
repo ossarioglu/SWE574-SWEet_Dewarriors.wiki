@@ -15,7 +15,6 @@
    * h) [Timeline Management](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Revision-of-Requirements-for-MVP2#c-h-timeline-management)
 
 ## A. Membership and Registration:
-1. Authenticated users shall use the platform.
 1. Guest users shall monitor the most popular upcoming public events, recent events, services and offerings. 
 1. Guests shall be able to search for services, events, members, locations.
 1. Guests shall not be able to see members participating in the events.
@@ -30,15 +29,15 @@
     * First name
     * Last name
     * Mobile phone number.
-    * Personal interests and skills with information on "What do you know or good at?", "What would you like to learn or interested in?"
+    * Personal interests and skills
     * A short bio
     * Location
-    * Picture is an optional field, maybe beneficial for attacking users for your services, or getting service.
+    * Profile Picture
 1. Members shall receive a verification email after registration.
-1. System shall not have any approval pending process which means everyone can join the community.
-1. Members will have 5 gift credits for the signup
+1. System shall not have any approval pending process.
+1. Members shall be given 5 gift credits at signup
 1. Members shall be able to log in by email and password.
-1. Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.
+1. Users shall not be able to sell any products.
 1. General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior
 1. Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.
 1. "New Comers" to systems are promoted by reminders.
