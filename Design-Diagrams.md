@@ -18,7 +18,7 @@
 
 ## Class Diagram
 
-<img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/161415259-127281ed-8e3d-462a-ab60-2ead183a918f.png">
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/163832936-7e8a1d50-316c-46a5-ae19-312074a54a1a.png">
 
 ## Sequence Diagrams
 
