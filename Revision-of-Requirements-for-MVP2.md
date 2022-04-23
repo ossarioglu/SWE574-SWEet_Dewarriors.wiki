@@ -87,8 +87,8 @@
 
 ### C. b) Service Creation (offering and event) and Amendments
 
-1. Users shall offer services to other signed community members by creating offerings in system.
-1. Users shall create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.
+1. Users shall offer services to other users by creating offerings in system.
+1. Users shall be able to create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each appointment should be separate events.
 1. Services categories' shall be created by the service category entries of members.
     * Services shall have a title.
     * Services shall have a location.
@@ -100,15 +100,15 @@
     * Deadline feature
          * DL for apply
          * Editing DL - notification for editing (last 24 hours no edit)
-1. Users shall edit their services
-1. Users shall delete their services
-1. Users shall customize deadline for cancelation on their offered services.
-1. Users shall lose credits for canceling the offered or taken service on a due date.
+1. Users shall be able to edit their services
+1. Users shall be able to delete their services
+1. Users shall set a deadline date for possible cancelation of their offered services.
+1. Users shall lose credits for canceling the offered or taken service after the cancellation deadline.
 1. Service offerer shall set a deadline for requesting to join her/his offered activity.
 1. When a service is canceled by its owner, credits paid by the participant members shall be refunded to them.
-1. When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted with the credit of service.
+1. When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted from the owner.
 1. Cancelled services shall be seen on the timeline with the status canceled.
-1. Users shall create social events as a non-credit activity.
+1. Users shall create social events, which are non-credit activities.
     * Events shall have a location.
     * Events shall have a title.
     * Events shall have a description.
@@ -120,15 +120,19 @@
     * Deadline feature
          * DL for apply
          * Editing DL - notification for editing (last 24 hours no edit)
-1. In order to dicipline participation for these non-credit activities, a deposit amount shall be deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser
+1. System shall deduct a deposit amount from the event participants at application. 
+1. System shall return the deposit amount to the event participants after the event takes place. 
+1. Event organiser shall decide on the amount of the refundable credit. (This process is designed to dicipline participation in non-credit activities).
 1. Users shall not get any punishments for not showing up to the events.
-1. Events shall have a rate.
+1. Events shall have a rating, given by their participants.
 1. Users shall create events with time, location, duration and optionally number of people allowed.
-1. Services shall have a rate.
-1. Users shall offer services together.
-1. Users shall create an offering as a group-event, however, user doesn't get total time credits of all participants.
-1. Events shall have privacy options with options public/private.
-1. Events shall have an optional participant picking option.
+1. Services shall have a rating, given by their participants.
+1. Service providers shall be able to offer services designed for multiple simultaneous service takers.
+1. Service providers create an offering as a group-event, however, user doesn't get total time credits of all participants.xxxxxxxxxxxxxxxxx
+1. Events shall have privacy options with options: public/private.
+1. Public events shall be distributed to the applicants according to the first come first served principle.
+1. Private events shall have a participant picking option.
+1. Creators of private events shall display all applicants, decide on the participants, select participants and decline the rest of the applicants.
 
 ### C. c) Search
 1. Users shall search and find services, events, members by typing keywords in the search bar and clicking on search button.
