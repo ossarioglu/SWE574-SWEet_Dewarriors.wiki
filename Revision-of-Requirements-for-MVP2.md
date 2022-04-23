@@ -71,17 +71,17 @@
 ## C. Features of System:
 ### C. a) Platform Principles
 
-1. Platform will be a web application having frontend and backend.
-1. System should be capable of giving service for millions of users. As prototype, capacity for fewer is ok.
-1. The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.
-1. The currency of the community is hour. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take service and they earn hours when they provide a service.
-1. A new member shall initially have 5 hours to take services (could be parametric, and be updated by admin as needed)
-1. User can be only at one event at the same time (no double-booking)
-1. Users shall only be able to offer services, whenever their credits had been reseted by the admin after punishment.
-1. Users shall not be able to request for joining an offered service in case they do not have enough credit.
-1. Credit limit is max 15 hours, so credits can be between 0 to 15. If user have 15 credits, he/she cannot offer new service.
-1. Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)
-1. Time and location service should work (given distance to given location) for searching activities
+1. System shall be a web application.
+1. System shall be capable of giving service for millions of users. 
+1. The prototype of the system shall have a lower capacity.
+1. The system shall consist of members who mutually provide&take services and create&join events. 
+1. The currency of the system shall be measured in hours.
+1. Users shall receive hours for provided services.
+1. Users shall spend hours for taken services.
+1. User shall attend only one event at one time (no double-booking)
+1. Users shall not be able to request joining an offered service in case they do not have enough credit.
+1. Maximum credit of the users shall be 15 hours. 
+1. System shall not allow users, who already have 15 hours of credit, to give services.
 
 
 
@@ -131,6 +131,7 @@
 1. Events shall have an optional participant picking option.
 
 ### C. c) Search
+1. Users shall be able to search for activities according to their time and location. 
 1. Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.
 1. The search function shall not work case sensitive.
 1. Users can filter the search result by providing filter areas like credits date etc.
