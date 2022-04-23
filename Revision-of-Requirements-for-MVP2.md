@@ -87,8 +87,8 @@
 
 ### C. b) Service Creation (offering and event) and Amendments
 
-1. Users can offer services to other signed community members by creating offerings in system.
-1. Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.
+1. Users shall offer services to other signed community members by creating offerings in system.
+1. Users shall create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.
 1. Services categories' shall be created by the service category entries of members.
     * Services shall have a title.
     * Services shall have a location.
@@ -100,15 +100,15 @@
     * Deadline feature
          * DL for apply
          * Editing DL - notification for editing (last 24 hours no edit)
-1. Users will be able to edit their services
-1. Users will be able to delete their services
-1. Users shall be able to customize deadline for cancelation on their offered services.
+1. Users shall edit their services
+1. Users shall delete their services
+1. Users shall customize deadline for cancelation on their offered services.
 1. Users shall lose credits for canceling the offered or taken service on a due date.
-1. Service offerer shall be able to set a deadline for requesting to join her/his offered activity.
+1. Service offerer shall set a deadline for requesting to join her/his offered activity.
 1. When a service is canceled by its owner, credits paid by the participant members shall be refunded to them.
 1. When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted with the credit of service.
-1. Cancelled services shall be able to be seen on the timeline with the status canceled.
-1. Users can create social events as a non-credit activity.
+1. Cancelled services shall be seen on the timeline with the status canceled.
+1. Users shall create social events as a non-credit activity.
     * Events shall have a location.
     * Events shall have a title.
     * Events shall have a description.
@@ -120,13 +120,13 @@
     * Deadline feature
          * DL for apply
          * Editing DL - notification for editing (last 24 hours no edit)
-1. In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser
+1. In order to dicipline participation for these non-credit activities, a deposit amount shall be deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser
 1. Users shall not get any punishments for not showing up to the events.
 1. Events shall have a rate.
-1. Users shall be able to create events with time, location, duration and optionally number of people allowed.
+1. Users shall create events with time, location, duration and optionally number of people allowed.
 1. Services shall have a rate.
-1. Users shall be able to offer services together.
-1. Users can create an offering as a group-event, however, user doesn't get total time credits of all participants.
+1. Users shall offer services together.
+1. Users shall create an offering as a group-event, however, user doesn't get total time credits of all participants.
 1. Events shall have privacy options with options public/private.
 1. Events shall have an optional participant picking option.
 
