@@ -195,8 +195,9 @@
 1. Commenting on services members receive shall be optional.
 1. Commenting on events members attend shall be optional.
 
-### C. h) Timeline Management
-1. Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.
-1. Cancelled events shall be able to be seen on the timeline with the status canceled.
-1. W3C Activity streams standards should be used to represent events such as when somebody has done something
+### C. h) Activity stream Management
+1. System shall have an activity stream feature.
+1. Users shall see the activities of their followed users via the activity stream.
+1. The activity stream shall display notifications of: recently created events, recently canceled events, friends who joined events, “New Comers” joining the system, new logged in friends.
+1. W3C Activity streams standards shall be used to represent events such as when somebody has done something
 
