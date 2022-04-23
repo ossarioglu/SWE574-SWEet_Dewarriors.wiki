@@ -164,10 +164,14 @@
 1. Recent activities of following users shall be viewed as  who’s editing, who is active with W3C activity stream standard (When somebody is doing something)
 
 ### C. e) Notification
-1. System should notifications when any transaction happens about user related features, Notification service works for entire system
-1. Participant members of the event shall be notified when the event owner cancels the event.
-1. Members shall be notified of the upcoming events they participate in.
-1. Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
+1. System shall send notifications related to the following user activities:
+     * request to join offer,
+     * approval of request to the offer, 
+     * reporting user, 
+     * cancellation of the offers to be joined,
+     * creation of new offer
+     * upcoming offers
+1. System shall give a ‘Notice me’ badge to the users who tried to get into +10(could be parametric) activities but no one had selected them so far.
 
 ### C. f) Request and Assignment
 1. Users should apply for services. They can apply multiple times, however their application is limited according to their credits.
