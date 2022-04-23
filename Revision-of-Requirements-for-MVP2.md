@@ -199,5 +199,5 @@
 1. System shall have an activity stream feature.
 1. Users shall see the activities of their followed users via the activity stream.
 1. The activity stream shall display notifications of: recently created events, recently canceled events, friends who joined events, “New Comers” joining the system, new logged in friends.
-1. W3C Activity streams standards shall be used to represent events such as when somebody has done something
+1. Activity stream feature shall verify the W3C Activity streams standards.
 
