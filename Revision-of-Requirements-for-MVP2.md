@@ -128,7 +128,8 @@
 1. Users shall create events with time, location, duration and optionally number of people allowed.
 1. Services shall have a rating, given by their participants.
 1. Service providers shall be able to offer services designed for multiple simultaneous service takers.
-1. Service providers create an offering as a group-event, however, user doesn't get total time credits of all participants.xxxxxxxxxxxxxxxxx
+1. All takers of services with multiple-simultaneous-service-takers shall pay the service credit representing the duration of the service (ex. -1 hour credit taken from 3 participants).
+1. Providers of services with multiple-simultaneous-service-takers shall receive the payment only once, representing the duration of the service (ex. +1 hour credit given. NOT 3x1= 3 hours).
 1. Events shall have privacy options with options: public/private.
 1. Public events shall be distributed to the applicants according to the first come first served principle.
 1. Private events shall have a participant picking option.
