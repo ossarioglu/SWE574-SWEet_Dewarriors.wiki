@@ -183,17 +183,18 @@
 1. Users shall display the list of service attendees.
 
 ### C. g) Handshaking
-1. After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.
-   * punctuality of participation: ontime / late / cancel
-   * content
-   * personal views
-1. Members shall be able to vote for an event between scores 1 and 5.
-1. Reputation point of members shall be the average rate of all services and events a member owns.
-1. Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.
-1. Reputation scoring is based on whether service is taken/given. If a user doesn't follow a scheduled appointment, or cancel last minute, reputation score is decreased.
-1. Members shall be able to vote for events they attended.
-1. Members shall be able to vote for services they attended.
-1. Members shall be able to comment for services they receive.
+1. After service occurs, users shall evaluate each other by rating and giving comments.
+   * possible evaluation criteria:
+       * punctuality of participation: ontime / late / cancel
+       * content
+       * personal views
+1. The evaluations shall affect the reputation points.
+1. Members shall vote for an event between scores 1 and 5, 5 meaning the highest rank.
+1. Reputation point of a member shall be the average of the ratings given for all services and events of that member.
+1. Service offerer shall receive the service credits after the rating of the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.
+1. Members shall vote for events they attended.
+1. Members shall vote for services they attended.
+1. Members shall comment for services they receive.
 1. Voting for services members receive shall be optional.
 1. Voting for events members attend shall be optional.
 1. Commenting on services members receive shall be optional.
