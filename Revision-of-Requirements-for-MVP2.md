@@ -38,38 +38,35 @@
 1. System shall give users 5 gift credits at signup.
 1. Members shall log in by email and password.
 1. Users shall not sell any products.
-1. Users shall report any other user whose behavior is considered offensive.
-1. Admins shall ban any reported user who post offensive arguments, porn, illegal service, and similar unethical behavior.
 1. System shall promote some offers given by "New Comer" users.
 1. The users shall give and receive "Badges"
 1. System shall have a system for "Badges".
 1. Badges shall be given by users to other users.
 1. Badges shall represent different characteristics of users (example: "Mentor" badged users interact with community, help "new comers" to make new friends).
-1. Application shall keep personal data properly in accordance with KVKK.
+1. System shall keep personal data properly in accordance with KVKK.
 1. Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
 1. Master Event Organizer badge shall be deserved after organizing 30+ events.
 1. Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
 1. Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.
 
 ## B. Administration of Platform:
-1. Administrator users shall view and modify information for all registered users, all offers and events created by users, view activities of other users.
-1. Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
-1. Admin shall be able to reset the users’ credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
-1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
-1. Admins shall be able to manually add a user in case there is a problem with her/his account.
+1. Users shall report any other user whose behavior is considered offensive.
+1. System shall notify the Admin when a users is reported.
+1. Admins shall ban any reported user who post offensive arguments, porn, illegal service, and similar unethical behavior.
+1. Admin shall reset the users’ credit, if user keeps not showing up to registered activities.
+1. Admin shall send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.
+1. Admins shall manually add a user in case there is a problem with the user's account.
 1. Admins shall be able to manually remove a user.
-1. Admins shall be able to solve the software related problems.
-1. Admins shall be able to see all the conflicts as well as private details of each user.
-1. According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.
-1. Admin can promote new comers' events in the system
-1. Admin shall have a dashboard to view activities at system.
-     * How may users
-     * How may logins
-     * How may activity in system
-     * Compare situations in interval of times in Graphs with fancy looking
+1. Admins shall solve the software related problems.
+1. Admin shall promote newcomer's events in the system.
+1. Admin shall view and modify information for: registered users, offers and events created by users, activities of other users.
+1. Admin shall have a dashboard to view the status of the system.
+     * How many users
+     * How many logins
+     * How many activities
+     * Display and compare activity time in Graphs
      * Customizable time interval selection as default week
-1. Admin applies Showcase (featured) services that they don’t have attention, and nobody noticed for promoting them
-1. Admin manages inappropriate service flag (inactive - in visible)
+1. Admin shall feature services with small number of interactions, if admin considered the service useful and worthy of promoting
 
 ## C. Features of System:
 ### C. a) Platform Principles
