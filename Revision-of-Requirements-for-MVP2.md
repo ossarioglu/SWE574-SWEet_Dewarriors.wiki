@@ -131,19 +131,19 @@
 1. Events shall have an optional participant picking option.
 
 ### C. c) Search
-1. Users shall be able to search for activities according to their time and location. 
-1. Users shall search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.
+1. Users shall search and find services, events, members by typing keywords in the search bar and clicking on search button.
+1. The search results shall consist of services, events, members related to the keyword.
 1. The search function shall not work case sensitive.
-1. Users shall filter the search result by providing filter areas like credits date etc.
-1. Users shall filter search results with type.
-1. System shall offer services according to availability of time credits after user searches events in system.?
-1. Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.
+1. System shall provide filters for the search result by providing filter areas like credits, date, time, location etc. 
+1. Users shall filter search results, by using the filters provided by the system.
+1. Search results shall display services according to user's availability of time credits.
 1. Services searched but not found by members shall be displayed on a board to whole members.
+1. Users shall search services they need to the platform in case no one is offering it, to trigger other users to possibly offer these services.
 1. Search shall have a "Recommendation Feature":
      * Services that may be interesting for me
      * Start with profile, and track user behaviors, compare similar users having similar behaviors, and use data for recommendation.
      * Recommendation success algorithm (Like and take the service) checks whether you like the recommendations 
-1.Search results shall be a mixture of new comers offer and others.
+1. Search results shall be a mixture of popular offers, offers provided by newcomers, recommended offers and others.
 
 ### C. d) Profile Management and Friendship
 1. Members shall follow each other.
