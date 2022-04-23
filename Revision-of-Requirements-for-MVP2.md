@@ -146,22 +146,22 @@
 1.Search results, shall be a mixture of new comers offer and others.
 
 ### C. d) Profile Management and Friendship
-1. Members shall be able to follow each other.
-1. Members shall be able to see their following and follower members.
+1. Members shall follow each other.
+1. Members shall see their following and follower members.
 1. Members shall have a page, on which their services are represented.
-1. Members shall be able to see upcoming and past events.
-1. Members shall be able to see attendees of upcoming and past events.
-1. Members shall be able to see the services offered by their following friends.
-1. Members shall be able to see the activities and events, taken by their following friends.
-1. Members shall be able to see the activities that might be interesting to them based on their profiles.
+1. Members shall see upcoming and past events.
+1. Members shall see attendees of upcoming and past events.
+1. Members shall see the services offered by their following friends.
+1. Members shall see the activities and events, taken by their following friends.
+1. Members shall see the activities that might be interesting to them based on their profiles.
 1. Members shall have an option for not sharing their joint activities with others.
-1. Members shall be able to see services offered by new comers.
-1. Members shall be able to send messages to each other via the application.
-1. Members shall be able to send emails to each other via the application.
-1. Members shall be able to see each person’s and each activity’s reviews and rates.
-1. Users shall be able to exchange contact information after agreeing on a service.
-1. History of services (what services are offered) should be reached at my own activities (Activity Log)
-1. Recent activities of following users shall be viewed as  who’s editing, who is active with W3C activity stream standard (When somebody is doing something)
+1. Members shall see services offered by new comers.
+1. Members shall send messages to each other via the application.
+1. Members shall send emails to each other via the application.
+1. Members shall see each person’s and each activity’s reviews and rates.
+1. Users shall exchange contact information after agreeing on a service.
+1. Users shall see their own activities (Activity Log) at "History of services" (what services have been offered so far).
+
 
 ### C. e) Notification
 1. System shall send notifications related to the following user activities:
