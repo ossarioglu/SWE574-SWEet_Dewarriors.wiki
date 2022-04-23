@@ -16,10 +16,10 @@
 
 ## A. Membership and Registration:
 1. Guest users shall monitor the most popular upcoming public events, recent events, services and offerings. 
-1. Guests shall be able to search for services, events, members, locations.
-1. Guests shall not be able to see members participating in the events.
-1. Guests shall not be able to attend public events accepting limited members.
-1. Guests shall not be able to officially attend public events accepting unlimited people.
+1. Guests shall search for services, events, members, locations.
+1. Guests shall not see members participating in the events.
+1. Guests shall not attend public events accepting limited members.
+1. Guests shall not officially attend public events accepting unlimited people.
 1. Guests shall see registration advice to the application.
 1. Users shall follow a sign-up process to become authenticated.
 1. Users shall sign up to use services.
@@ -35,15 +35,17 @@
     * Profile Picture
 1. Members shall receive a verification email after registration.
 1. System shall not have any approval pending process.
-1. Members shall be given 5 gift credits at signup
-1. Members shall be able to log in by email and password.
-1. Users shall not be able to sell any products.
-1. Users shall be able to report any other user whose behavior is considered offensive.
-1. Admins shall be able to ban any reported user who post offensive arguments, porn, illegal service, and similar unethical behavior.
-1. Some offers given by "New Comer" users shall be promoted.
-1. The users shall be able to give and recieve "Badges"
-1. There shall be several "Badges" for representing different characteristics of users (example: "Mentor" badged users interact with community, help "new comers" to make new friends).
-1. Application shall keep personal data properly in accordance with KVKK
+1. System shall give users 5 gift credits at signup.
+1. Members shall log in by email and password.
+1. Users shall not sell any products.
+1. Users shall report any other user whose behavior is considered offensive.
+1. Admins shall ban any reported user who post offensive arguments, porn, illegal service, and similar unethical behavior.
+1. System shall promote some offers given by "New Comer" users.
+1. The users shall give and receive "Badges"
+1. System shall have a system for "Badges".
+1. Badges shall be given by users to other users.
+1. Badges shall represent different characteristics of users (example: "Mentor" badged users interact with community, help "new comers" to make new friends).
+1. Application shall keep personal data properly in accordance with KVKK.
 1. Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.
 1. Master Event Organizer badge shall be deserved after organizing 30+ events.
 1. Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.
