@@ -174,13 +174,13 @@
 1. System shall give a ‘Notice me’ badge to the users who tried to get into +10(could be parametric) activities but no one had selected them so far.
 
 ### C. f) Request and Assignment
-1. Users should apply for services. They can apply multiple times, however their application is limited according to their credits.
-1. When users apply, their credit is blocked for the amount required for offering.
-1. There is an approval process for offering users. He/she checks applications and decide on user to get service.
-1. Users can decline its service attendees
-1. If user is not selected for offering, his/her blocked credit is returned back to user.
-1. Appointments can be cancelled affecting reputation point.
-1. Users can list their service attendees
+1. Users shall apply for services if their credits are enough to afford that service.
+1. System shall block the required service credit amount of the users who applied to a service, but have not been confirmed as official attendants by the service provider.
+1. Service providers shall display all service applications, accept applicants as official attendants and decline all other applicants.
+1. System shall return the blocked credit amount of the declined applicants.
+1. Users shall be able to cancel appointments.
+1. Canceling appointments shall decrease the reputation points.
+1. Users shall display the list of service attendees.
 
 ### C. g) Handshaking
 1. After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.
