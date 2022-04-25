@@ -1,4 +1,3 @@
-
 ## Landing Page
 
 ![WhatsApp Image 2022-04-03 at 23 24 25](https://user-images.githubusercontent.com/60520606/161486836-99ece1f7-d7bb-49e7-b599-e0d81207537f.jpeg)
@@ -18,4 +17,14 @@
 ## Create Event Page
 
 ![WhatsApp Image 2022-04-03 at 23 24 42](https://user-images.githubusercontent.com/60520606/161486833-f14af2e3-8d77-4825-a514-7fd4948e5117.jpeg)
+
+# Additional UI for MVP2
+
+## Update Offer Details UI
+
+![Update Offer Details UI](https://user-images.githubusercontent.com/60520606/165056763-fb99ecf2-0b3c-49b0-ba31-b2733b3823e1.png)
+
+## Notifications UI
+
+![Notification UI](https://user-images.githubusercontent.com/60520606/165056833-adf5edd1-7628-4d30-aabf-7fb4ad98fdee.png)
 
