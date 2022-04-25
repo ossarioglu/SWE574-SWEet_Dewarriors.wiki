@@ -47,7 +47,7 @@
    * [Use-case diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-case-diagram)
    * [Class diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Class-diagram)
    * [Sequence diagram](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Sequence-diagram)
-
+* [All Revised Diagrams for MVP2](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Design-Diagrams#revised-diagrams-mvp2) 
 ***
 
 
