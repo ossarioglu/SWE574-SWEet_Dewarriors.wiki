@@ -53,11 +53,10 @@
 
 ## Use Case Diagram
 
-[Blank diagram (1).pdf](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/files/8553653/Blank.diagram.1.pdf)
-
+![image](https://user-images.githubusercontent.com/60520606/165070519-14987810-119f-487c-b524-b718c65aec23.png)
 
 ## Class Diagram
 
-![image](https://user-images.githubusercontent.com/60520606/165070519-14987810-119f-487c-b524-b718c65aec23.png)
 
-## Sequence Diagrams
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/163832936-7e8a1d50-316c-46a5-ae19-312074a54a1a.png">
+
