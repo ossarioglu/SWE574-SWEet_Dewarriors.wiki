@@ -51,5 +51,10 @@
 
 # Revised Diagrams MVP2
 
+## Use Case Diagram
 
+## Class Diagram
 
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/163832936-7e8a1d50-316c-46a5-ae19-312074a54a1a.png">
+
+## Sequence Diagrams
