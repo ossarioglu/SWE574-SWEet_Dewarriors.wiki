@@ -58,6 +58,6 @@
 
 ## Class Diagram
 
-<img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/163832936-7e8a1d50-316c-46a5-ae19-312074a54a1a.png">
+![image](https://user-images.githubusercontent.com/60520606/165070519-14987810-119f-487c-b524-b718c65aec23.png)
 
 ## Sequence Diagrams
