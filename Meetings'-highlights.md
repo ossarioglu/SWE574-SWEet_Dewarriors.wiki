@@ -25,6 +25,7 @@
 
 ***
 
+We discussed some of the **new requirements**.
 * Users should be able to give and receive **badges** (ex: community builder badge to people who foster good communities)
 * In order to give an offer, the user needs to take an offer- Admin should set thresholds (which are parametric)
 * Everyone's time is equal (no bonus to offers taken from newcomers)
