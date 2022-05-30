@@ -1,4 +1,4 @@
-# Searching scenario
+# Searching & Badge impression scenario
 
 
 ***
