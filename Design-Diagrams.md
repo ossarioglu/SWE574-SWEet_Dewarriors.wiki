@@ -60,3 +60,7 @@
 
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/1201548/163832936-7e8a1d50-316c-46a5-ae19-312074a54a1a.png">
 
+## Sequence Diagram
+![WhatsApp Image 2022-06-02 at 01 09 45](https://user-images.githubusercontent.com/8656320/171512173-a9d0632c-e6d6-4a35-8e70-8b83814dc9f5.jpeg)
+![Screen Shot 2022-06-02 at 01 24 44](https://user-images.githubusercontent.com/8656320/171512187-52d0c41a-caa8-4e94-8d08-5a88b98d9f0d.png)
+
