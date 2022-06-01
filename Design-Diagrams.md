@@ -63,4 +63,5 @@
 ## Sequence Diagram
 ![WhatsApp Image 2022-06-02 at 01 09 45](https://user-images.githubusercontent.com/8656320/171512173-a9d0632c-e6d6-4a35-8e70-8b83814dc9f5.jpeg)
 ![Screen Shot 2022-06-02 at 01 24 44](https://user-images.githubusercontent.com/8656320/171512187-52d0c41a-caa8-4e94-8d08-5a88b98d9f0d.png)
+![Screen Shot 2022-06-02 at 01 34 22](https://user-images.githubusercontent.com/8656320/171512848-39a63fc9-2639-445d-a610-23a47776bee3.png)
 
