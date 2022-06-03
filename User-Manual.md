@@ -58,127 +58,90 @@ Users can search offers based on different sortings:
 
 
 
-Badge and Semantic searching impression on search results:
+## Badge and Semantic searching impression on search results:
 
 In our system we have 5 different user types, which have different priorities.
 Badges from highest to lowest priority:
 
 
-Newcomer
-Community Builder
-People with no badges
-Master Event Organizer
-Great Service Provider
+* Newcomer
+* Community Builder
+* People with no badges
+* Master Event Organizer
+* Great Service Provider
 
 The results of the users’ searching, must have some offers from people with different badges. Our system first gets all the results for newcomers’ offers and adds them to our recommendation algorithm, which gives out a newcomer’s offer that is closest to the user’s profile and users’ search filtering.
 Mentioned process happens for the rest of the offers that belong to other badge owners( CommunityBuilder —> People with no badges → Master Event Organizer → Great Service Provider).
 And then the mentioned cycle would get repeated over and over, till there is no offer results left.
 
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853776-ebd6caa2-c4bb-4488-8a5e-9de07e616863.png">
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853786-19134ee4-5236-4c0a-b7c4-fcb6945fa584.png">
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853800-441713ca-c861-4a1e-ab90-908b33cbe6f4.png">
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Messaging:
+## Messaging:
 
 Users can send each other messages, by clicking on mails from the right navbar.
 
-
-
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853892-5deba433-8787-4387-b3f7-953c68fcbc72.png">
 
 Then, messaging page would show up. By clicking on the “Compose a new message” button, users can send a message to other users.
 
-
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853907-1d4a5e70-f7a3-43cc-a875-8799c3a05feb.png">
 
 
 
 Users can even send a message to different users at the same time, to do so, they just have to type a username, then space and another username. After clicking on either Subject or Body input place, the system will automatically recognize the usernames and put ; after each one as a confirmation.
 
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853937-c6089109-41f2-4880-99ab-567822f39323.png">
 
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171853952-909e5628-e25e-47f3-99fd-833fef5c6848.png">
 
 Inside the inbox section, users can see the received messages. Messages with blue colors stand for unread messages and those with normal colors are seen ones.
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854010-549612d5-5175-4840-ba0a-bf03d25d462b.png">
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854024-688a47c2-64be-404f-989a-ca78e0cd9cb5.png">
 
 
 Users can reply to a message by clicking on the “Reply” button.
 
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854042-b05ebc7e-5911-42ca-9404-7821ee58cea3.png">
 
 By doing so, A pop up message would appear that has the receiver’s username and subject automatically inside it.
 
-
-
-
-
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854064-7cc3ae4a-dbf8-4327-b716-c6b9b9e92b7d.png">
 
 
 
 In case the received or sent message has more than one receiver, by clicking on “Reply all” button, the system automatically gets all the usernames as the recipients and would automatically add the previous subject as well.
 
 
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854093-79ddfd15-f727-418f-b405-0bdec00403f6.png">
 
-
-
-
-
-
-
-
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854123-c0293ae6-2d91-4ac5-9473-70ec2e0f7ac3.png">
 
 
 Both sent and received messages, have options to get deleted. For doing so user can click on “Delete” button, and then user needs to confirm deletion. 
 
 
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854153-995cd123-b14c-4c0c-80e4-7da0129f9e6d.png">
 
-
-
-
-
-
-
-
-
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854172-60399c03-0d2e-436a-bc33-e2fb313f8a42.png">
 
 
 
 Users can see the deleted messages in the “Deleted” section.
 
-
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854200-afed6913-f505-491c-b24f-41639648c6b9.png">
 
 
 They can restore deleted messages, by clicking on the “Restore” button.
 
 
-
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/92673495/171854217-ac0b12fc-03f1-441f-84ae-4c309d20a094.png">
 
 
 
@@ -186,8 +149,10 @@ They can restore deleted messages, by clicking on the “Restore” button.
 
 Next, there is another title in the navbar, that leads to the “Create Offer” page. From here, users can type in the required fields: Title, Location, Start Date, Duration, Amendment Deadline, Tags, Participation Limit, Type, and adding a photo. Both Services and Events are considered as offers, and they are created from the same page.
 
+<img width="383" alt="image" src="https://user-images.githubusercontent.com/92673495/171854236-84dc99a7-77c5-48f7-9a56-9d503f1f46d5.png">
 
-Feed Page:
+
+## Feed Page:
 
 The feed page is quite similar to the home page, except that they imply only the users that we are following. If the users we follow create new offers or start following new users, the notifications will appear on this page.  
 
