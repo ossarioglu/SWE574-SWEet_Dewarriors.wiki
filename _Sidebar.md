@@ -77,11 +77,13 @@
 <img src="https://user-images.githubusercontent.com/92673495/171851842-8c3fd236-2331-4942-8898-5d0b5649d9cc.png" width="70" height="70">
 
 **User Manual**
+
 * [User Manual](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/User-Manual)
+
+***
 
  <img src="https://cdn.icon-icons.com/icons2/2338/PNG/512/research_icon_142638.png" width="60" height="60"> 
 
-***
 
 
 **Research**
