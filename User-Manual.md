@@ -156,34 +156,42 @@ Next, there is another title in the navbar, that leads to the “Create Offer”
 
 The feed page is quite similar to the home page, except that they imply only the users that we are following. If the users we follow create new offers or start following new users, the notifications will appear on this page.  
 
+<img width="387" alt="image" src="https://user-images.githubusercontent.com/92673495/171854374-cf07fccc-e370-4d14-9705-f104014bcaf5.png">
 
-Dropdown on right corner
+
+## User Information
 
 At the end of the navbar,  we have a dropdown menu, with information of the amount of credit left, and other links that take us to: Profile page, My Offers page, Handshaking page and Mails page. Lastly there is also a link for logging out of the system. Also, notice the red circle on top of the profile image, on right side. This number shows the notifications. If clicked, the webapp leads to a page, where all notifications are listed. User might choose to mark the notification as seen.
 
-Profile Page 
+<img width="165" alt="image" src="https://user-images.githubusercontent.com/92673495/171854483-9908c2b2-d173-49ed-a97a-8dbe36d7eccd.png">
+
+
+## Profile Page 
 
 The profile page has some basic information of the user related to: Username, Name, email, credirs, blocked credits, total number of  handshakes, Ranking avarage point, skills, interests, badges, location. Lastly, there is a button leading to the update profile page. All information above, can be edited from the update profile page.
 
+<img width="367" alt="image" src="https://user-images.githubusercontent.com/92673495/171854518-fcc7ce93-54af-47ec-adf3-2f056bdb0c28.png">
 
 
-Update Profile Page 
+## Update Profile Page 
 
 Update profile page is displaying fields that can be edited by the user. The user can change profile picture, choose location, add new tags for their interests and skills from this page.
 
+<img width="366" alt="image" src="https://user-images.githubusercontent.com/92673495/171854545-e77812f2-5dc1-4649-a418-e8facc34a040.png">
 
 
-My Offers page
+## My Offers page
 
 This page displays as a list, all ongoing offers, belonging to the user. Next to each offer, there are two buttons, one for deleting the offer, and the other for editing offer. Edit offer button takes to edit offer page, where all fields can be modified as the user desires. 
 
-Handshake page
+## Handshake page
 
 On handshaking page, User can see all people who have aplied to thier offer. Among those, user can choose with whom to handshake and realise the offered service/ event.
 
-Admin page
+## Admin page
 
 If entering the website url + /admin/ , in our case, meaning the link below:
 http://ec2-52-214-80-212.eu-west-1.compute.amazonaws.com/admin/login/?next=/admin/
 we can enter as a superuser: admin, password: admin. From here, we have the ability to delete or edit anything, like users, events, etc.
 
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/92673495/171854623-587be24e-7dd9-4aed-b25e-d57e4462d1e5.png">
